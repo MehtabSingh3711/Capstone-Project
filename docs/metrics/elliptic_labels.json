@@ -1,0 +1,17 @@
+{
+  "dataset": "Elliptic++ transactions",
+  "source": "https://github.com/git-disl/EllipticPlusPlus",
+  "labels": {
+    "1": "illicit",
+    "2": "licit",
+    "3": "unknown"
+  },
+  "row_count": 203769,
+  "label_counts": {
+    "licit": 42019,
+    "illicit": 4545,
+    "unknown": 157205
+  },
+  "features_file": "txs_features.csv",
+  "classes_file": "txs_classes.csv"
+}
