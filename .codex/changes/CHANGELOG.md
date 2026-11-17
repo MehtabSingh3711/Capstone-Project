@@ -10,3 +10,6 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A3 | coder-fast | src/ingest/ethereum.py, tests/ingest/test_ethereum.py | pace requests for Etherscan free-tier quota and retry categorized transient errors observed during live verification
 - [x] A2 | checker | src/ingest/tron.py, tests/ingest/test_tron.py | validate provider success and reject repeated pagination tokens before caching, and clear Ruff F401
 - [x] A3 | coder-fast | tests/ingest/test_ethereum.py | remove trailing blank lines flagged by staged Git whitespace check
+- [x] A4 | coder-deep | docs/DATA_SCHEMA.md, src/schema.py, src/ingest/normalize.py, sql/raw_transactions.sql, tests/test_schema.py, tests/ingest/test_normalize.py | normalize real TRON and ETH transactions into the shared schema and align NFT fields
+- [x] A4 | checker | docs/DATA_SCHEMA.md, src/schema.py, src/ingest/normalize.py, sql/raw_transactions.sql, tests/test_schema.py, tests/ingest/test_normalize.py | repair Markdown, represent unknown TRC20 block without a fabricated value, and align Team B NFT quantity semantics
+- [x] A4 | checker | docs/DATA_SCHEMA.md, src/ingest/normalize.py, tests/ingest/test_normalize.py | preserve unknown NFT quantity for merged Ethereum cache rows without standard or explicit quantity
