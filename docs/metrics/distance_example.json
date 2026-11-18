@@ -1,0 +1,32 @@
+{
+  "type": "hand-built synthetic example",
+  "seed": "ethereum 0xd",
+  "max_hops": 6,
+  "formula": "exp(-distance)",
+  "results": {
+    "0xa@ethereum": {
+      "distance_to_known_bad": 3,
+      "distance_risk": 0.049787068367863944
+    },
+    "0xb@ethereum": {
+      "distance_to_known_bad": 2,
+      "distance_risk": 0.1353352832366127
+    },
+    "0xc@ethereum": {
+      "distance_to_known_bad": 1,
+      "distance_risk": 0.36787944117144233
+    },
+    "0xd@ethereum": {
+      "distance_to_known_bad": 0,
+      "distance_risk": 1.0
+    },
+    "0xe@ethereum": {
+      "distance_to_known_bad": 7,
+      "distance_risk": 0.0
+    },
+    "0xf@ethereum": {
+      "distance_to_known_bad": 7,
+      "distance_risk": 0.0
+    }
+  }
+}

@@ -18,3 +18,10 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A6 | coder-fast | src/ingest/known_bad.py, tests/ingest/test_known_bad.py | preserve combined source provenance and exercise actual feed formats, safe refresh, and optional CryptoScamDB behavior
 - [x] A6 | coder-fast | src/ingest/known_bad.py, tests/ingest/test_known_bad.py | finish Ruff cleanup and verify optional scam-source handling against the published API
 - [x] A6 | checker | src/ingest/known_bad.py, tests/ingest/test_known_bad.py | distinguish historical notice-only evidence from current SDN and validate feeds before publishing raw caches
+- [x] A7 | coder-fast | src/signals/connectivity.py, tests/signals/test_connectivity.py | count distinct directed wallet connections and verify 200 wallets with three manual checks
+- [x] A8 | coder-deep | src/signals/speed.py, tests/signals/test_speed.py | match same-asset funds FIFO and flag rapid onward movement
+- [x] A9 | coder-deep | src/signals/distance.py, tests/signals/test_distance.py, docs/RISK_SPREADING.md | compute capped chain-local hops to known-bad and distance decay
+- [x] A4 | user | docs/DATA_SCHEMA.md | record Team C confirmation without changing schema fields
+- [x] A9 | coder-deep | docs/metrics/distance_example.json | save the executable synthetic worked example used by the risk-spreading docs
+- [x] A10 | coder-fast | src/signals/features.py, src/signals/quality.py, tests/signals/test_features.py, tests/signals/test_quality.py, data/processed/wallet_features.parquet | join chain-scoped signals and validate a feature table generated from existing caches
+- [x] A8 | checker | src/signals/speed.py, tests/signals/test_speed.py | filter NFTs by canonical kind and isolate contractless assets in FIFO

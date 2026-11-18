@@ -40,4 +40,4 @@ Reproduce from the repository root with Python 3.11 and existing A3 caches:
 ./.venv/Scripts/python.exe -c "import json; from pathlib import Path; import pandas as pd; from src.ingest.normalize import normalize_ethereum, normalize_tron; [(lambda f: print(c, len(f), int((f.kind == 'nft').sum()), int(f[['chain','tx_hash','ts_utc','from_addr','asset','kind']].isna().sum().sum()), int(f.block.isna().sum())))(pd.concat([n(json.loads(p.read_text(encoding='utf-8'))) for p in sorted((Path('data/raw')/c).glob('*.json'))], ignore_index=True)) for c,n in [('tron',normalize_tron),('ethereum',normalize_ethereum)]]"
 ```
 
-Team C schema sign-off is pending coordination. This document describes the proposed contract and implementation; it does not claim approval.
+The shared transaction schema is confirmed by Team C. This document records the signed-off contract and implementation.
