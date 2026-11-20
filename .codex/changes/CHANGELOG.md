@@ -25,3 +25,6 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A9 | coder-deep | docs/metrics/distance_example.json | save the executable synthetic worked example used by the risk-spreading docs
 - [x] A10 | coder-fast | src/signals/features.py, src/signals/quality.py, tests/signals/test_features.py, tests/signals/test_quality.py, data/processed/wallet_features.parquet | join chain-scoped signals and validate a feature table generated from existing caches
 - [x] A8 | checker | src/signals/speed.py, tests/signals/test_speed.py | filter NFTs by canonical kind and isolate contractless assets in FIFO
+- [x] A11 | planner | docs/MODEL_DESIGN.md | define shared graph features, node semantics, temporal evaluation and Bitcoin to TRON/ETH transfer limits before training
+- [x] A11 | coder-fast | docs/MODEL_DESIGN.md | save the planner design in a concise one-page model specification
+- [x] A11 | checker | docs/MODEL_DESIGN.md | clarify target edges and retrospective static-label timing limitation
