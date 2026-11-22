@@ -103,3 +103,21 @@ def test_nft_amount_requires_explicit_valid_token_value():
     assert amounts["0xexplicit"] == Decimal("3")
     assert pd.isna(amounts["0xinvalid"])
     assert pd.isna(amounts["0xnegative"])
+
+
+def test_failed_native_executions_are_excluded_but_legacy_rows_are_kept():
+    eth_rows = [
+        {"hash": "failed", "timeStamp": "1700000000", "from": "a", "value": "1", "blockNumber": "1", "isError": "1"},
+        {"hash": "legacy", "timeStamp": "1700000000", "from": "a", "value": "1", "blockNumber": "2"},
+    ]
+    eth = normalize_ethereum({"normal": eth_rows, "token": [], "nft": []})
+    assert list(eth["tx_hash"]) == ["legacy"]
+
+    tron_rows = [
+        {"txID": "failed", "blockNumber": 1, "block_timestamp": 1700000000000,
+         "ret": [{"contractRet": "REVERT"}], "raw_data": {"contract": []}},
+        {"txID": "legacy", "blockNumber": 2, "block_timestamp": 1700000000000,
+         "raw_data": {"contract": [{"type": "TransferContract", "parameter": {"value": {"owner_address": "TFrom", "to_address": "TTo", "amount": 1}}}]}},
+    ]
+    tron = normalize_tron({"transactions": tron_rows, "trc20_transactions": []})
+    assert list(tron["tx_hash"]) == ["legacy"]

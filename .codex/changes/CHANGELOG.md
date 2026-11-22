@@ -28,3 +28,16 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A11 | planner | docs/MODEL_DESIGN.md | define shared graph features, node semantics, temporal evaluation and Bitcoin to TRON/ETH transfer limits before training
 - [x] A11 | coder-fast | docs/MODEL_DESIGN.md | save the planner design in a concise one-page model specification
 - [x] A11 | checker | docs/MODEL_DESIGN.md | clarify target edges and retrospective static-label timing limitation
+- [x] A3 | deep-review | src/ingest/ethereum.py, tests/ingest/test_ethereum.py | redact credential-bearing provider exceptions
+- [x] A4 | deep-review | src/ingest/normalize.py, tests/ingest/test_normalize.py | exclude failed Ethereum and TRON execution from financial evidence
+- [x] A5 | deep-review | src/ingest/elliptic.py, tests/ingest/test_elliptic.py | reject incomplete label coverage
+- [x] A12 | coder-deep | src/model/data.py, scripts/prepare_features.py, tests/model/test_data.py | validate dataset sources and engineer dated wallet snapshots
+- [x] A12 | coder-deep | src/model/gnn.py, src/model/train.py, src/model/eval.py, scripts/train_gnn.py, tests/model/test_train.py | train and compare wallet GraphSAGE with CPU and Kaggle dual T4 support
+- [x] A12 | checker | src/model/data.py, scripts/prepare_features.py | resolve feature preparation lint findings
+- [x] A12 | checker | src/model/data.py, tests/model/test_data.py | enforce earliest wallet cohort from unsorted metadata and fail at exact chunk-boundary overflow
+- [x] A12 | checker | src/model/data.py, tests/model/test_data.py | preserve metadata time step for first-observed wallet cohorts including wallets without edges
+- [x] A12 | checker | src/model/train.py, tests/model/test_train.py | support two-rank Windows PyTorch Gloo without libuv
+- [x] A12 | orchestrator | src/model/data.py, tests/model/test_data.py | align snapshot nodes, distinct counterparties, and undirected message passing with A11
+- [x] A12 | orchestrator | scripts/prepare_features.py, tests/model/test_data.py | allow duplicated unlabeled context across Ethereum sources while blocking supervised overlap and no-history labels
+- [x] A12 | kaggle run | src/model/train.py, tests/model/test_train.py | compare pre and post optimization weights on a common device in the two GPU assertion
+- [x] A12 | kaggle run | src/model/train.py, tests/model/test_train.py | serialize PyTorch version as plain text so Kaggle checkpoints load via weights-only on local CPU

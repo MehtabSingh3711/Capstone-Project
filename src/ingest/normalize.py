@@ -36,6 +36,21 @@ def _nft_quantity(raw: Any) -> Decimal | None:
     return quantity
 
 
+def _ethereum_execution_failed(row: dict[str, Any]) -> bool:
+    return str(row.get("isError", "")).strip() == "1" or str(
+        row.get("txreceipt_status", "")
+    ).strip() == "0"
+
+
+def _tron_execution_failed(row: dict[str, Any]) -> bool:
+    results = row.get("ret")
+    return isinstance(results, list) and any(
+        isinstance(result, dict)
+        and str(result.get("contractRet", "")).upper() not in {"", "SUCCESS"}
+        for result in results
+    )
+
+
 def _rows(value: Any) -> Iterable[dict[str, Any]]:
     if isinstance(value, list):
         for entry in value:
@@ -72,6 +87,8 @@ def normalize_ethereum(payload: dict[str, Any]) -> pd.DataFrame:
     """Normalize Etherscan normal, ERC-20 and NFT event arrays."""
     records: list[dict[str, Any]] = []
     for row in _rows(payload.get("normal", [])):
+        if _ethereum_execution_failed(row):
+            continue
         records.append({
             "chain": "ethereum", "tx_hash": row.get("hash"), "ts_utc": _timestamp(row["timeStamp"]),
             "from_addr": (row.get("from") or "").lower(), "to_addr": (row.get("to") or None).lower() if row.get("to") else None,
@@ -105,6 +122,8 @@ def normalize_tron(payload: dict[str, Any]) -> pd.DataFrame:
     """Normalize paged TronGrid native and TRC-20 account event arrays."""
     records: list[dict[str, Any]] = []
     for row in _rows(payload.get("transactions", [])):
+        if _tron_execution_failed(row):
+            continue
         for contract in row.get("raw_data", {}).get("contract", []):
             if contract.get("type") not in {"TransferContract", "TransferAssetContract"}:
                 continue

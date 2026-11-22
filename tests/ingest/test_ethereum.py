@@ -1,4 +1,5 @@
 import json
+import traceback
 
 import pytest
 
@@ -60,11 +61,22 @@ def test_retries_rate_limit_and_handles_empty_wallet(tmp_path, monkeypatch):
 
 def test_does_not_cache_partial_failure_and_does_not_leak_key(tmp_path, monkeypatch):
     monkeypatch.setattr(ethereum.time, "sleep", lambda _: None)
+    api_key = "secret"
     session = Session([{"status": "1", "result": []}] + [{"status": "0", "message": "NOTOK", "result": "bad key=secret"}] * 5)
     with pytest.raises(ethereum.EtherscanError) as error:
-        ethereum.ingest_wallet(WALLET, api_key="secret", cache_dir=tmp_path, session=session)
+        ethereum.ingest_wallet(WALLET, api_key=api_key, cache_dir=tmp_path, session=session)
     assert "secret" not in str(error.value)
+    assert "secret" not in "".join(traceback.format_exception(error.value))
     assert not list(tmp_path.glob("*.json"))
+
+
+def test_request_error_traceback_does_not_expose_api_key(monkeypatch):
+    monkeypatch.setattr(ethereum.time, "sleep", lambda _: None)
+    api_key = "dummy-key"
+    session = Session([ethereum.requests.ConnectionError(api_key)] * ethereum.MAX_ATTEMPTS)
+    with pytest.raises(ethereum.EtherscanError) as error:
+        ethereum._request_page({"apikey": api_key}, session=session)
+    assert "dummy-key" not in "".join(traceback.format_exception(error.value))
 
 
 def test_cached_wallet_reruns_without_api_key_or_network(tmp_path, monkeypatch):

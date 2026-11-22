@@ -29,6 +29,12 @@ def load_elliptic(
         raise ValueError("Class CSV must contain 'txId' and 'class'")
     if features["txId"].duplicated().any() or classes["txId"].duplicated().any():
         raise ValueError("Transaction IDs must be unique in both CSV files")
+    if features["txId"].isna().any() or classes["txId"].isna().any():
+        raise ValueError("Transaction IDs cannot be missing")
+    feature_ids = set(features["txId"])
+    class_ids_set = set(classes["txId"])
+    if feature_ids != class_ids_set:
+        raise ValueError("Feature and class CSVs must contain matching transaction IDs")
 
     classes = classes.copy()
     class_ids = pd.to_numeric(classes["class"], errors="coerce")
@@ -46,6 +52,9 @@ def label_distribution(frame: pd.DataFrame) -> dict[str, int]:
     """Return counts for every published label, including absent classes."""
     if "label" not in frame:
         raise ValueError("DataFrame must contain a 'label' column")
+    valid = {"licit", "illicit", "unknown"}
+    if frame["label"].isna().any() or not frame["label"].isin(valid).all():
+        raise ValueError("Labels must be licit, illicit, or unknown with no missing values")
     counts = frame["label"].value_counts()
     return {name: int(counts.get(name, 0)) for name in ("licit", "illicit", "unknown")}
 

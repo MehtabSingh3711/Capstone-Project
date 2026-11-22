@@ -1,0 +1,187 @@
+{
+  "seed": 42,
+  "model": "two_layer_mean_graphsage",
+  "selection": {
+    "metric": "validation_f1",
+    "threshold": 0.46849337220191956,
+    "score": 0.25914587478953005
+  },
+  "validation": {
+    "elliptic:bitcoin": {
+      "count": 38116,
+      "positive_count": 2371,
+      "precision": 0.15829827021972884,
+      "recall": 0.7140447068747364,
+      "f1": 0.25914587478953005,
+      "roc_auc": 0.8053944952764495,
+      "average_precision": 0.18949479420295856
+    },
+    "overall": {
+      "count": 38116,
+      "positive_count": 2371,
+      "precision": 0.15829827021972884,
+      "recall": 0.7140447068747364,
+      "f1": 0.25914587478953005,
+      "roc_auc": 0.8053944952764495,
+      "average_precision": 0.18949479420295856
+    }
+  },
+  "test": {
+    "elliptic:bitcoin": {
+      "count": 54335,
+      "positive_count": 2518,
+      "precision": 0.12479031434614543,
+      "recall": 0.6795075456711676,
+      "f1": 0.2108571076468051,
+      "roc_auc": 0.8216516515789214,
+      "average_precision": 0.1696079625454738
+    },
+    "overall": {
+      "count": 54335,
+      "positive_count": 2518,
+      "precision": 0.12479031434614543,
+      "recall": 0.6795075456711676,
+      "f1": 0.2108571076468051,
+      "roc_auc": 0.8216516515789214,
+      "average_precision": 0.1696079625454738
+    }
+  },
+  "bitcoin_only": {
+    "elliptic:bitcoin": {
+      "count": 54335,
+      "positive_count": 2518,
+      "precision": 0.12479031434614543,
+      "recall": 0.6795075456711676,
+      "f1": 0.2108571076468051,
+      "roc_auc": 0.8216516515789214,
+      "average_precision": 0.1696079625454738
+    },
+    "overall": {
+      "count": 54335,
+      "positive_count": 2518,
+      "precision": 0.12479031434614543,
+      "recall": 0.6795075456711676,
+      "f1": 0.2108571076468051,
+      "roc_auc": 0.8216516515789214,
+      "average_precision": 0.1696079625454738
+    }
+  },
+  "optional_ethereum_comparisons": {},
+  "training": {
+    "epochs": 8,
+    "batch_size": 4096,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "train_sources": [
+      "elliptic"
+    ],
+    "scaler_train_nodes": 172903,
+    "train_class_weights": [
+      0.5286712646484375,
+      9.219526290893555
+    ],
+    "feature_mean": [
+      1.0458803176879883,
+      0.4976838529109955,
+      1.472166657447815
+    ],
+    "feature_scale": [
+      0.9710326194763184,
+      0.773552417755127,
+      0.8426402807235718
+    ],
+    "rank_execution": [
+      {
+        "rank": 0,
+        "device": "cuda:0",
+        "optimization_steps": 312
+      },
+      {
+        "rank": 1,
+        "device": "cuda:1",
+        "optimization_steps": 312
+      }
+    ]
+  },
+  "provenance": {
+    "manifest": "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/manifest.json",
+    "snapshots": [
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000001.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000002.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000003.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000004.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000005.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000006.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000007.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000008.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000009.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000010.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000011.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000012.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000013.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000014.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000015.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000016.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000017.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000018.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000019.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000020.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000021.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000022.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000023.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000024.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000025.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000026.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000027.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000028.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000029.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000030.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000031.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000032.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000033.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000034.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000035.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000036.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000037.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000038.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000039.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000040.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000041.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000042.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000043.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000044.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000045.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000046.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000047.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000048.pt",
+      "/kaggle/input/datasets/mehtabsingh3711/capstone-a12-bitcoin-wallet-snapshots/elliptic/step-000000000049.pt"
+    ],
+    "snapshot_sources": [
+      "elliptic"
+    ],
+    "torch_version": "2.11.0+cu130",
+    "cuda_version": "13.0",
+    "cuda_available": true,
+    "rank_execution": [
+      {
+        "rank": 0,
+        "device": "cuda:0",
+        "optimization_steps": 312
+      },
+      {
+        "rank": 1,
+        "device": "cuda:1",
+        "optimization_steps": 312
+      }
+    ]
+  },
+  "evaluation_cohorts": {
+    "validation_sources": [
+      "elliptic"
+    ],
+    "test_sources": [
+      "elliptic"
+    ],
+    "threshold_selection": "validation masks only; shared cohort for every train-source configuration"
+  }
+}

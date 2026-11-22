@@ -61,9 +61,9 @@ def _request_page(params: dict[str, str], *, session: Any = requests) -> list[di
             response = session.get(API_URL, params=params, timeout=30)
             response.raise_for_status()
             payload = response.json()
-        except (requests.RequestException, ValueError) as exc:
+        except (requests.RequestException, ValueError):
             if attempt == MAX_ATTEMPTS - 1:
-                raise EtherscanError("Etherscan request failed after retries") from exc
+                raise EtherscanError("Etherscan request failed after retries") from None
             time.sleep(min(2**attempt, 30))
             continue
 
