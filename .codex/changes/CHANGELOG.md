@@ -41,3 +41,6 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A12 | orchestrator | scripts/prepare_features.py, tests/model/test_data.py | allow duplicated unlabeled context across Ethereum sources while blocking supervised overlap and no-history labels
 - [x] A12 | kaggle run | src/model/train.py, tests/model/test_train.py | compare pre and post optimization weights on a common device in the two GPU assertion
 - [x] A12 | kaggle run | src/model/train.py, tests/model/test_train.py | serialize PyTorch version as plain text so Kaggle checkpoints load via weights-only on local CPU
+- [x] A12 | user | notebooks/xblock_features.ipynb | engineer readable Ethereum wallet features and charts on the attached XBlock Kaggle dataset
+- [x] A12 | kaggle run | notebooks/xblock_features.ipynb | discover the graph within the Kaggle dataset mount
+- [x] A12 | checker | notebooks/xblock_features.ipynb | validate notebook cell IDs, restricted NetworkX cached views, and unbiased chart sampling
