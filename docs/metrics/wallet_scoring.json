@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "scoring_thresholds": {
+    "ethereum_checkpoint_validation_cutoff_score": 37.97984421253204,
+    "tron_direct_or_historical_rule_score": 75.0
+  },
+  "known_bad_by_chain": {
+    "tron": {
+      "observed_wallets": 108286,
+      "model_eligible_wallets": 108286,
+      "scored_wallets": 108286,
+      "flagged_wallets": 99036,
+      "current_known_bad_overlaps": 271,
+      "historical_only_known_bad_overlaps": 0,
+      "observed_direct_anchor_flags": 271
+    },
+    "ethereum": {
+      "observed_wallets": 157,
+      "model_eligible_wallets": 55,
+      "scored_wallets": 55,
+      "flagged_wallets": 25,
+      "current_known_bad_overlaps": 0,
+      "historical_only_known_bad_overlaps": 0,
+      "observed_direct_anchor_flags": 0
+    }
+  },
+  "sources": {
+    "tron_cached_files": 273,
+    "ethereum_cached_files": 3,
+    "model_checkpoint": "C:\\Users\\mehta\\Downloads\\Capstone-Project\\data\\processed\\xblock-rgcn-final\\xblock_phishing_results\\xblock_rgcn_checkpoint.pt",
+    "ethereum_role_csv": "data/processed/kaggle-etherscan-types/etherscan_account_types.csv"
+  },
+  "source_windows": {
+    "tron": {
+      "min": "2018-08-23 08:24:45+00:00",
+      "max": "2026-11-23 02:10:09+00:00"
+    },
+    "ethereum": {
+      "min": "2021-02-19 15:10:12+00:00",
+      "max": "2026-11-13 01:34:59+00:00"
+    }
+  },
+  "rules": {
+    "tron": "current direct anchor=100; observed direct transfer=90; historical-only=75; <=1 hop=55; <=3 hops=30; FIFO fast contextual adds 10 capped at 65; fast-only=20; other=0; export threshold 75 retains direct observations and historical-only matches while keeping weaker graph context reviewable in the scored frame",
+    "ethereum": "RGCN sigmoid output x 100 (uncalibrated score); validation cutoff is 0.37979844212532043"
+  },
+  "limits": "ETH score applies an XBlock phishing-trained RGCN only to observed native ETH transfer participants, excluding token/NFT-only activity and self-transfers; current listed anchors override the RGCN only when in that model graph. The model is not a generic fraud classifier and deployment coverage differs from the notebook's enriched bounded samples. TRON rules are transparent heuristics, not probabilities. Known-bad list overlap is not proof of activity or wrongdoing."
+}

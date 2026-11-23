@@ -46,3 +46,7 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A12 | checker | notebooks/xblock_features.ipynb | validate notebook cell IDs, restricted NetworkX cached views, and unbiased chart sampling
 - [x] A12 | user | notebooks/xblock_phishing_rgcn.ipynb | train the paper-inspired Ethereum phishing RGCN with date-aware held-out evaluation and readable Kaggle outputs
 - [x] A12 | checker | notebooks/xblock_phishing_rgcn.ipynb | filter neighborhood discovery by scoring date and eliminate silent edge truncation
+- [x] A13 | coder-deep | src/model/apply.py, tests/model/test_apply.py, docs/metrics/top20_review.md, docs/metrics/wallet_scoring.json, data/exports/flagged_wallets.{csv,parquet} | apply Ethereum RGCN and explainable TRON scoring to cached observations with contract exports
+- [x] A14 | coder-fast | docs/TRANSFER_NOTES.md | report chain-specific flag rates, watchlist overlap, and limits using saved scoring results
+- [x] A13 | checker | src/model/apply.py, tests/model/test_apply.py, docs/metrics/top20_review.md, docs/metrics/wallet_scoring.json | preserve historical rule score and use only comparable native ETH transfer inputs
+- [x] A13 | checker | src/model/apply.py, tests/model/test_apply.py | separate native and token asset keys in TRON FIFO timing
