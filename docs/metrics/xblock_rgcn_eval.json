@@ -1,0 +1,72 @@
+{
+  "threshold": 0.37979844212532043,
+  "common_scoring_cutoffs_unix_seconds": {
+    "train": 1520523646.4,
+    "validation": 1528062326.8,
+    "test": 1547889862.0
+  },
+  "graph_sampling": {
+    "train": {
+      "eligible_edges_seen": 359593,
+      "sampled_edges": 80000,
+      "edge_sampling_rate": 0.22247374114624033,
+      "score_cutoff_unix_seconds": 1520523646.4
+    },
+    "validation": {
+      "eligible_edges_seen": 284544,
+      "sampled_edges": 80000,
+      "edge_sampling_rate": 0.2811515969410706,
+      "score_cutoff_unix_seconds": 1528062326.8
+    },
+    "test": {
+      "eligible_edges_seen": 61927,
+      "sampled_edges": 61927,
+      "edge_sampling_rate": 1.0,
+      "score_cutoff_unix_seconds": 1547889862.0
+    }
+  },
+  "best_epoch": 27,
+  "role_tagged_graph_nodes": 1059,
+  "role_coverage": 0.00035614727345552647,
+  "balanced_test": {
+    "precision": 0.7511737089201878,
+    "recall": 0.8,
+    "f1": 0.774818401937046,
+    "average_precision": 0.871823021786273,
+    "support": 400,
+    "confusion_matrix": [
+      [
+        147,
+        53
+      ],
+      [
+        40,
+        160
+      ]
+    ]
+  },
+  "pressure_test": {
+    "precision": 0.07339449541284404,
+    "recall": 0.8,
+    "f1": 0.13445378151260504,
+    "average_precision": 0.4079755579382026,
+    "positive_support": 200,
+    "unknown_support": 10000
+  },
+  "cohort_sizes": {
+    "train": {
+      "positive": 200,
+      "unknown": 200
+    },
+    "validation": {
+      "positive": 200,
+      "unknown": 200
+    },
+    "test": {
+      "positive": 200,
+      "unknown": 200
+    }
+  },
+  "label_note": "isp=0 unflagged/unknown proxy negative",
+  "relation_adaptation": "Etherscan-derived source-role to target-role edge types; unmatched wallets are untyped"
+}

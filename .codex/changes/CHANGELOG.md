@@ -44,3 +44,5 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A12 | user | notebooks/xblock_features.ipynb | engineer readable Ethereum wallet features and charts on the attached XBlock Kaggle dataset
 - [x] A12 | kaggle run | notebooks/xblock_features.ipynb | discover the graph within the Kaggle dataset mount
 - [x] A12 | checker | notebooks/xblock_features.ipynb | validate notebook cell IDs, restricted NetworkX cached views, and unbiased chart sampling
+- [x] A12 | user | notebooks/xblock_phishing_rgcn.ipynb | train the paper-inspired Ethereum phishing RGCN with date-aware held-out evaluation and readable Kaggle outputs
+- [x] A12 | checker | notebooks/xblock_phishing_rgcn.ipynb | filter neighborhood discovery by scoring date and eliminate silent edge truncation
