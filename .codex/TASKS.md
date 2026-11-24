@@ -39,9 +39,9 @@ Status: [x] done, [ ] open. Dates: module freeze 30 Nov 2026, submission 7 Dec 2
 - [x] A21 TOUGH: verify the fixed funding gate, minimum two positive signals and C>=0.60 on test cases, run on flagged wallets, write crosschain_matches.{csv,parquet} AND data/exports/cross_chain_clusters.json in Team B's format. AC: all files exist, confidence 0-100, ETH addresses lowercase.
 
 ## M6 Delivery
-- [ ] A22 EASY: src/export/reasons.py (plain-English reasons), docs/API_FIELDS.md, docs/MODEL_README.md (how Team C reruns scoring).
-- [ ] A23 TOUGH: scripts/run_pipeline.py (signals -> model -> linker, timed, logs errors), docs/LIMITATIONS.md. LIMITATIONS must state the 1:50 result honestly (see A29).
-- [ ] A24 EASY: docs/REPORT_TEAM_A.md. Risk-scoring and cross-chain sections, numbers from metrics files only.
+- [x] A22 EASY: src/export/reasons.py (plain-English reasons), docs/API_FIELDS.md, docs/MODEL_README.md (how Team C reruns scoring).
+- [x] A23 TOUGH: scripts/run_pipeline.py (signals -> model -> linker, timed, logs errors), docs/LIMITATIONS.md. LIMITATIONS must state the 1:50 result honestly (see A29).
+- [x] A24 EASY: docs/REPORT_TEAM_A.md. Risk-scoring and cross-chain sections, numbers from metrics files only.
 
 ## M7 Team B handoff (only when the user says go)
 - [ ] A25 EASY: scripts/handoff_team_b.py. Copies data/exports/cross_chain_clusters.json to Capstone_Project_Hardik_Part/data/cross_chain_clusters.json (the ONLY write allowed into that folder), runs `python Capstone_Project_Hardik_Part/scripts/cross_chain_nft_crosscheck.py`, prints its status line and overlap count. Never runs the full Team B pipeline. AC: idempotent, aborts if the source is missing or empty. Then docs/TEAMB_CROSSCHECK.md ("no overlap" is a valid finding).

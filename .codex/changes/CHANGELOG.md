@@ -70,3 +70,7 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A31 | coder-fast | data/known_bad/bridge_links.csv | add only publicly linked, on-chain verified Ethereum/TRON bridge transfers and measure funding availability
 - [x] A32 | coder-fast | scripts/run_crosschain_demo.py, docs/CROSSCHAIN_DEMO.md, tests/test_crosschain_demo.py, data/demo/ | demonstrate true and decoy pairs without mixing synthetic and real exports
 - [x] A32 | coder-fast | docs/CROSSCHAIN_DEMO.md and demo fixtures | show each pair directly and ensure exchange decoys exercise the actual exchange signal
+- [x] A22 | coder-fast | src/export/reasons.py, docs/API_FIELDS.md, docs/MODEL_README.md | explain wallet flags and document Team C scoring reruns
+- [x] A23 | coder-deep | scripts/run_pipeline.py, docs/LIMITATIONS.md | orchestrate cached scoring and linker stages and document saved evaluation limits
+- [x] A24 | coder-fast | docs/REPORT_TEAM_A.md | summarize risk scoring and the cross-chain results consistently with LIMITATIONS
+- [x] A23 | coder-deep | docs/metrics/crosschain_eval.json, docs/metrics/rank_eval.json | preserve saved evidence for the reported cross-chain and review-budget numbers
