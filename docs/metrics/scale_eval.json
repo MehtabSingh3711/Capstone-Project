@@ -1,0 +1,1167 @@
+{
+  "experiment": "xblock_training_size_rgcn_scale",
+  "seed_list": [
+    42,
+    43,
+    44
+  ],
+  "run_count": 12,
+  "bootstrap_resamples": 1000,
+  "bootstrap_method": "stratified percentile bootstrap, resample each class with replacement",
+  "evaluation": {
+    "source": "frozen v2 seed-42 test cohort and pressure set",
+    "positive_count": 200,
+    "negative_count": 10000,
+    "addresses_sha256_sorted_lower": "da229042836010a488b136f73e9e2a9fd6e96d388cac6b7121392e140b7f839a",
+    "graph_invariants": {
+      "validation": {
+        "split": "validation",
+        "address_sha256_sorted_lower": "2c35e3fa31452a8eae302629a0deb4d71a6f4df00e1aa90fbe23c6b61a205796",
+        "nodes": 7098,
+        "in_degree_sum": 16054.0,
+        "out_degree_sum": 16054.0,
+        "pagerank_sum": 1.0,
+        "edge_count_directed_with_reverse": 160000,
+        "edge_hash_sha256": "573096ae9a6a0f429c3f1effb99a588955fb4ad8a02c44c94fc77607a606c5e5",
+        "eligible_edges_seen": 284544,
+        "sampled_edges": 80000,
+        "score_cutoff_unix_seconds": 1528062326.8
+      },
+      "test": {
+        "split": "test",
+        "address_sha256_sorted_lower": "85d70fefa1d5b168551b11ef85150f5e8cc11082962b11dbe423fd608e6bfc26",
+        "nodes": 12000,
+        "in_degree_sum": 10744.0,
+        "out_degree_sum": 10744.0,
+        "pagerank_sum": 1.0000001192092896,
+        "edge_count_directed_with_reverse": 123854,
+        "edge_hash_sha256": "1738a251d46b6176e0a1c1c1e474aef2732b8fa5cdd8f066eebd86e4a5ff2204",
+        "eligible_edges_seen": 61927,
+        "sampled_edges": 61927,
+        "score_cutoff_unix_seconds": 1547889862.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "run_id": 0,
+      "seed": 42,
+      "train_positive_count": 200,
+      "train_negative_count": 200,
+      "pos_weight": 1.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 80000,
+        "sampled_nodes": 6760,
+        "candidate_nodes": 6760,
+        "eligible_edges_seen": 359593,
+        "sampled_edges": 80000
+      },
+      "best_epoch_validation_only": 26,
+      "metrics": {
+        "roc_auc": 0.865421,
+        "average_precision": 0.42106641078152923,
+        "precision_at_20": 0.8,
+        "recall_at_20": 0.08,
+        "precision_at_100": 0.7,
+        "recall_at_100": 0.35,
+        "precision_at_500": 0.24,
+        "recall_at_500": 0.6
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8317208875,
+          0.8961043249999999
+        ],
+        "average_precision": [
+          0.3502168033505142,
+          0.4975365798804525
+        ],
+        "precision_at_20": [
+          0.65,
+          1.0
+        ],
+        "recall_at_20": [
+          0.065,
+          0.1
+        ],
+        "precision_at_100": [
+          0.59,
+          0.78
+        ],
+        "recall_at_100": [
+          0.295,
+          0.39
+        ],
+        "precision_at_500": [
+          0.212,
+          0.266
+        ],
+        "recall_at_500": [
+          0.53,
+          0.665
+        ]
+      },
+      "predictions_file": "run_00_seed_42/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 0,
+      "seed": 43,
+      "train_positive_count": 200,
+      "train_negative_count": 200,
+      "pos_weight": 1.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 80000,
+        "sampled_nodes": 6760,
+        "candidate_nodes": 6760,
+        "eligible_edges_seen": 359593,
+        "sampled_edges": 80000
+      },
+      "best_epoch_validation_only": 34,
+      "metrics": {
+        "roc_auc": 0.837283,
+        "average_precision": 0.35585715271650636,
+        "precision_at_20": 0.8,
+        "recall_at_20": 0.08,
+        "precision_at_100": 0.62,
+        "recall_at_100": 0.31,
+        "precision_at_500": 0.19,
+        "recall_at_500": 0.475
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8031498375,
+          0.8683884000000001
+        ],
+        "average_precision": [
+          0.2857851145783793,
+          0.4302963919837966
+        ],
+        "precision_at_20": [
+          0.6,
+          0.95
+        ],
+        "recall_at_20": [
+          0.06,
+          0.095
+        ],
+        "precision_at_100": [
+          0.53,
+          0.7
+        ],
+        "recall_at_100": [
+          0.265,
+          0.35
+        ],
+        "precision_at_500": [
+          0.162,
+          0.21604999999999996
+        ],
+        "recall_at_500": [
+          0.405,
+          0.540125
+        ]
+      },
+      "predictions_file": "run_00_seed_43/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 0,
+      "seed": 44,
+      "train_positive_count": 200,
+      "train_negative_count": 200,
+      "pos_weight": 1.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 80000,
+        "sampled_nodes": 6760,
+        "candidate_nodes": 6760,
+        "eligible_edges_seen": 359593,
+        "sampled_edges": 80000
+      },
+      "best_epoch_validation_only": 40,
+      "metrics": {
+        "roc_auc": 0.8396509999999998,
+        "average_precision": 0.35175924972477995,
+        "precision_at_20": 0.8,
+        "recall_at_20": 0.08,
+        "precision_at_100": 0.64,
+        "recall_at_100": 0.32,
+        "precision_at_500": 0.17,
+        "recall_at_500": 0.425
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8072821187500002,
+          0.87258250625
+        ],
+        "average_precision": [
+          0.2822162834242127,
+          0.4227287566038583
+        ],
+        "precision_at_20": [
+          0.6,
+          0.95
+        ],
+        "recall_at_20": [
+          0.06,
+          0.095
+        ],
+        "precision_at_100": [
+          0.54,
+          0.72
+        ],
+        "recall_at_100": [
+          0.27,
+          0.36
+        ],
+        "precision_at_500": [
+          0.144,
+          0.198
+        ],
+        "recall_at_500": [
+          0.36,
+          0.495
+        ]
+      },
+      "predictions_file": "run_00_seed_44/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 1,
+      "seed": 42,
+      "train_positive_count": 418,
+      "train_negative_count": 418,
+      "pos_weight": 1.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 13819,
+        "eligible_edges_seen": 383348,
+        "sampled_edges": 383348
+      },
+      "best_epoch_validation_only": 29,
+      "metrics": {
+        "roc_auc": 0.890418,
+        "average_precision": 0.4585058816289004,
+        "precision_at_20": 0.8,
+        "recall_at_20": 0.08,
+        "precision_at_100": 0.71,
+        "recall_at_100": 0.355,
+        "precision_at_500": 0.288,
+        "recall_at_500": 0.72
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8596786812500001,
+          0.9164634562500001
+        ],
+        "average_precision": [
+          0.39232483847422156,
+          0.5334951673320187
+        ],
+        "precision_at_20": [
+          0.6,
+          0.95
+        ],
+        "recall_at_20": [
+          0.06,
+          0.095
+        ],
+        "precision_at_100": [
+          0.62,
+          0.79
+        ],
+        "recall_at_100": [
+          0.31,
+          0.395
+        ],
+        "precision_at_500": [
+          0.264,
+          0.312
+        ],
+        "recall_at_500": [
+          0.66,
+          0.78
+        ]
+      },
+      "predictions_file": "run_01_seed_42/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 1,
+      "seed": 43,
+      "train_positive_count": 418,
+      "train_negative_count": 418,
+      "pos_weight": 1.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 13851,
+        "eligible_edges_seen": 496625,
+        "sampled_edges": 400000
+      },
+      "best_epoch_validation_only": 33,
+      "metrics": {
+        "roc_auc": 0.8337699999999999,
+        "average_precision": 0.3920217621222584,
+        "precision_at_20": 0.75,
+        "recall_at_20": 0.075,
+        "precision_at_100": 0.59,
+        "recall_at_100": 0.295,
+        "precision_at_500": 0.244,
+        "recall_at_500": 0.61
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.794264475,
+          0.8708999375000002
+        ],
+        "average_precision": [
+          0.3213940917886602,
+          0.46302244487764554
+        ],
+        "precision_at_20": [
+          0.55,
+          0.9
+        ],
+        "recall_at_20": [
+          0.055,
+          0.09
+        ],
+        "precision_at_100": [
+          0.48,
+          0.67
+        ],
+        "recall_at_100": [
+          0.24,
+          0.335
+        ],
+        "precision_at_500": [
+          0.22,
+          0.27
+        ],
+        "recall_at_500": [
+          0.55,
+          0.675
+        ]
+      },
+      "predictions_file": "run_01_seed_43/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 1,
+      "seed": 44,
+      "train_positive_count": 418,
+      "train_negative_count": 418,
+      "pos_weight": 1.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 13881,
+        "eligible_edges_seen": 425653,
+        "sampled_edges": 400000
+      },
+      "best_epoch_validation_only": 40,
+      "metrics": {
+        "roc_auc": 0.8909345,
+        "average_precision": 0.5074337200436222,
+        "precision_at_20": 0.7,
+        "recall_at_20": 0.07,
+        "precision_at_100": 0.69,
+        "recall_at_100": 0.345,
+        "precision_at_500": 0.304,
+        "recall_at_500": 0.76
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8616667312499999,
+          0.9191178812499999
+        ],
+        "average_precision": [
+          0.427924071205275,
+          0.5834749851291049
+        ],
+        "precision_at_20": [
+          0.5,
+          0.9
+        ],
+        "recall_at_20": [
+          0.05,
+          0.09
+        ],
+        "precision_at_100": [
+          0.61,
+          0.79
+        ],
+        "recall_at_100": [
+          0.305,
+          0.395
+        ],
+        "precision_at_500": [
+          0.282,
+          0.328
+        ],
+        "recall_at_500": [
+          0.705,
+          0.82
+        ]
+      },
+      "predictions_file": "run_01_seed_44/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 2,
+      "seed": 42,
+      "train_positive_count": 418,
+      "train_negative_count": 2090,
+      "pos_weight": 5.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 18221,
+        "eligible_edges_seen": 268307,
+        "sampled_edges": 268307
+      },
+      "best_epoch_validation_only": 40,
+      "metrics": {
+        "roc_auc": 0.897364,
+        "average_precision": 0.4944552128604167,
+        "precision_at_20": 0.7,
+        "recall_at_20": 0.07,
+        "precision_at_100": 0.71,
+        "recall_at_100": 0.355,
+        "precision_at_500": 0.288,
+        "recall_at_500": 0.72
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8679229812499997,
+          0.92323303125
+        ],
+        "average_precision": [
+          0.42582839980702974,
+          0.5751140174488429
+        ],
+        "precision_at_20": [
+          0.5,
+          0.9
+        ],
+        "recall_at_20": [
+          0.05,
+          0.09
+        ],
+        "precision_at_100": [
+          0.62,
+          0.79
+        ],
+        "recall_at_100": [
+          0.31,
+          0.395
+        ],
+        "precision_at_500": [
+          0.26395,
+          0.312
+        ],
+        "recall_at_500": [
+          0.659875,
+          0.78
+        ]
+      },
+      "predictions_file": "run_02_seed_42/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 2,
+      "seed": 43,
+      "train_positive_count": 418,
+      "train_negative_count": 2090,
+      "pos_weight": 5.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 30140,
+        "eligible_edges_seen": 53602,
+        "sampled_edges": 53602
+      },
+      "best_epoch_validation_only": 37,
+      "metrics": {
+        "roc_auc": 0.887961,
+        "average_precision": 0.4415901248469937,
+        "precision_at_20": 0.8,
+        "recall_at_20": 0.08,
+        "precision_at_100": 0.61,
+        "recall_at_100": 0.305,
+        "precision_at_500": 0.282,
+        "recall_at_500": 0.705
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8572882062500001,
+          0.91691405625
+        ],
+        "average_precision": [
+          0.37135004417762013,
+          0.5186381427616833
+        ],
+        "precision_at_20": [
+          0.59875,
+          0.95
+        ],
+        "recall_at_20": [
+          0.059875000000000005,
+          0.095
+        ],
+        "precision_at_100": [
+          0.52,
+          0.7
+        ],
+        "recall_at_100": [
+          0.26,
+          0.35
+        ],
+        "precision_at_500": [
+          0.258,
+          0.31
+        ],
+        "recall_at_500": [
+          0.645,
+          0.775
+        ]
+      },
+      "predictions_file": "run_02_seed_43/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 2,
+      "seed": 44,
+      "train_positive_count": 418,
+      "train_negative_count": 2090,
+      "pos_weight": 5.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 15927,
+        "eligible_edges_seen": 405149,
+        "sampled_edges": 400000
+      },
+      "best_epoch_validation_only": 35,
+      "metrics": {
+        "roc_auc": 0.8853675,
+        "average_precision": 0.4856096979374878,
+        "precision_at_20": 0.7,
+        "recall_at_20": 0.07,
+        "precision_at_100": 0.69,
+        "recall_at_100": 0.345,
+        "precision_at_500": 0.288,
+        "recall_at_500": 0.72
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8532986125,
+          0.91245055
+        ],
+        "average_precision": [
+          0.4124668114990789,
+          0.5596878044607255
+        ],
+        "precision_at_20": [
+          0.5,
+          0.9
+        ],
+        "recall_at_20": [
+          0.05,
+          0.09
+        ],
+        "precision_at_100": [
+          0.6,
+          0.77
+        ],
+        "recall_at_100": [
+          0.3,
+          0.385
+        ],
+        "precision_at_500": [
+          0.26595,
+          0.312
+        ],
+        "recall_at_500": [
+          0.664875,
+          0.78
+        ]
+      },
+      "predictions_file": "run_02_seed_44/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 3,
+      "seed": 42,
+      "train_positive_count": 418,
+      "train_negative_count": 4180,
+      "pos_weight": 10.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 21585,
+        "eligible_edges_seen": 183778,
+        "sampled_edges": 183778
+      },
+      "best_epoch_validation_only": 27,
+      "metrics": {
+        "roc_auc": 0.8846757500000001,
+        "average_precision": 0.41687832987890155,
+        "precision_at_20": 0.7,
+        "recall_at_20": 0.07,
+        "precision_at_100": 0.63,
+        "recall_at_100": 0.315,
+        "precision_at_500": 0.266,
+        "recall_at_500": 0.665
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.85834115,
+          0.9118985062500001
+        ],
+        "average_precision": [
+          0.34739805377023314,
+          0.4913953022419949
+        ],
+        "precision_at_20": [
+          0.5,
+          0.9
+        ],
+        "recall_at_20": [
+          0.05,
+          0.09
+        ],
+        "precision_at_100": [
+          0.54,
+          0.71
+        ],
+        "recall_at_100": [
+          0.27,
+          0.355
+        ],
+        "precision_at_500": [
+          0.242,
+          0.288
+        ],
+        "recall_at_500": [
+          0.605,
+          0.72
+        ]
+      },
+      "predictions_file": "run_03_seed_42/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 3,
+      "seed": 43,
+      "train_positive_count": 418,
+      "train_negative_count": 4180,
+      "pos_weight": 10.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 34379,
+        "eligible_edges_seen": 54594,
+        "sampled_edges": 54594
+      },
+      "best_epoch_validation_only": 35,
+      "metrics": {
+        "roc_auc": 0.8915759999999999,
+        "average_precision": 0.5015470803104111,
+        "precision_at_20": 0.8,
+        "recall_at_20": 0.08,
+        "precision_at_100": 0.71,
+        "recall_at_100": 0.355,
+        "precision_at_500": 0.306,
+        "recall_at_500": 0.765
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8611798687499999,
+          0.9199467625
+        ],
+        "average_precision": [
+          0.4355024709086942,
+          0.5883441599521132
+        ],
+        "precision_at_20": [
+          0.6,
+          0.95
+        ],
+        "recall_at_20": [
+          0.06,
+          0.095
+        ],
+        "precision_at_100": [
+          0.64,
+          0.81
+        ],
+        "recall_at_100": [
+          0.32,
+          0.405
+        ],
+        "precision_at_500": [
+          0.282,
+          0.32804999999999995
+        ],
+        "recall_at_500": [
+          0.705,
+          0.8201249999999999
+        ]
+      },
+      "predictions_file": "run_03_seed_43/predictions_test_pressure.csv"
+    },
+    {
+      "run_id": 3,
+      "seed": 44,
+      "train_positive_count": 418,
+      "train_negative_count": 4180,
+      "pos_weight": 10.0,
+      "train_graph": {
+        "node_cap": 12000,
+        "edge_cap": 400000,
+        "sampled_nodes": 12000,
+        "candidate_nodes": 29206,
+        "eligible_edges_seen": 90444,
+        "sampled_edges": 90444
+      },
+      "best_epoch_validation_only": 38,
+      "metrics": {
+        "roc_auc": 0.8920299999999999,
+        "average_precision": 0.5015984793135292,
+        "precision_at_20": 0.8,
+        "recall_at_20": 0.08,
+        "precision_at_100": 0.72,
+        "recall_at_100": 0.36,
+        "precision_at_500": 0.298,
+        "recall_at_500": 0.745
+      },
+      "bootstrap_95ci": {
+        "roc_auc": [
+          0.8645479249999998,
+          0.9201504625000002
+        ],
+        "average_precision": [
+          0.436970638952853,
+          0.5800033235559762
+        ],
+        "precision_at_20": [
+          0.6,
+          0.95
+        ],
+        "recall_at_20": [
+          0.06,
+          0.095
+        ],
+        "precision_at_100": [
+          0.63,
+          0.8
+        ],
+        "recall_at_100": [
+          0.315,
+          0.4
+        ],
+        "precision_at_500": [
+          0.274,
+          0.32
+        ],
+        "recall_at_500": [
+          0.685,
+          0.8
+        ]
+      },
+      "predictions_file": "run_03_seed_44/predictions_test_pressure.csv"
+    }
+  ],
+  "limits": "isp=0 is unflagged/unknown, not confirmed safe; labels and current role labels lack as-of dates; Ethereum-only results do not establish transfer to Bitcoin, TRON, or current wallets.",
+  "baseline_highcap": {
+    "experiment": "xblock_baseline_highcap_control",
+    "seed_list": [
+      42,
+      43,
+      44
+    ],
+    "run_count": 3,
+    "bootstrap_resamples": 1000,
+    "bootstrap_method": "stratified percentile bootstrap, resample each class with replacement",
+    "evaluation": {
+      "source": "frozen v2 seed-42 test cohort and pressure set",
+      "positive_count": 200,
+      "negative_count": 10000,
+      "addresses_sha256_sorted_lower": "da229042836010a488b136f73e9e2a9fd6e96d388cac6b7121392e140b7f839a",
+      "graph_invariants": {
+        "validation": {
+          "split": "validation",
+          "address_sha256_sorted_lower": "2c35e3fa31452a8eae302629a0deb4d71a6f4df00e1aa90fbe23c6b61a205796",
+          "nodes": 7098,
+          "in_degree_sum": 16054.0,
+          "out_degree_sum": 16054.0,
+          "pagerank_sum": 1.0,
+          "edge_count_directed_with_reverse": 160000,
+          "edge_hash_sha256": "573096ae9a6a0f429c3f1effb99a588955fb4ad8a02c44c94fc77607a606c5e5",
+          "eligible_edges_seen": 284544,
+          "sampled_edges": 80000,
+          "score_cutoff_unix_seconds": 1528062326.8
+        },
+        "test": {
+          "split": "test",
+          "address_sha256_sorted_lower": "85d70fefa1d5b168551b11ef85150f5e8cc11082962b11dbe423fd608e6bfc26",
+          "nodes": 12000,
+          "in_degree_sum": 10744.0,
+          "out_degree_sum": 10744.0,
+          "pagerank_sum": 1.0000001192092896,
+          "edge_count_directed_with_reverse": 123854,
+          "edge_hash_sha256": "1738a251d46b6176e0a1c1c1e474aef2732b8fa5cdd8f066eebd86e4a5ff2204",
+          "eligible_edges_seen": 61927,
+          "sampled_edges": 61927,
+          "score_cutoff_unix_seconds": 1547889862.0
+        }
+      }
+    },
+    "runs": [
+      {
+        "run_id": 0,
+        "seed": 42,
+        "train_positive_count": 200,
+        "train_negative_count": 200,
+        "pos_weight": 1.0,
+        "train_graph": {
+          "node_cap": 12000,
+          "edge_cap": 400000,
+          "sampled_nodes": 6760,
+          "candidate_nodes": 6760,
+          "eligible_edges_seen": 359593,
+          "sampled_edges": 359593
+        },
+        "best_epoch_validation_only": 25,
+        "metrics": {
+          "roc_auc": 0.8759359999999999,
+          "average_precision": 0.46996688679308585,
+          "precision_at_20": 0.75,
+          "recall_at_20": 0.075,
+          "precision_at_100": 0.67,
+          "recall_at_100": 0.335,
+          "precision_at_500": 0.29,
+          "recall_at_500": 0.725
+        },
+        "bootstrap_95ci": {
+          "roc_auc": [
+            0.84430529375,
+            0.90596981875
+          ],
+          "average_precision": [
+            0.3948448496123319,
+            0.547132509956643
+          ],
+          "precision_at_20": [
+            0.6,
+            1.0
+          ],
+          "recall_at_20": [
+            0.06,
+            0.1
+          ],
+          "precision_at_100": [
+            0.58,
+            0.75
+          ],
+          "recall_at_100": [
+            0.29,
+            0.375
+          ],
+          "precision_at_500": [
+            0.266,
+            0.314
+          ],
+          "recall_at_500": [
+            0.665,
+            0.785
+          ]
+        },
+        "predictions_file": "data/processed/xblock_baseline_highcap/xblock_phishing_baseline_highcap/run_00_seed_42/predictions_test_pressure.csv"
+      },
+      {
+        "run_id": 0,
+        "seed": 43,
+        "train_positive_count": 200,
+        "train_negative_count": 200,
+        "pos_weight": 1.0,
+        "train_graph": {
+          "node_cap": 12000,
+          "edge_cap": 400000,
+          "sampled_nodes": 6760,
+          "candidate_nodes": 6760,
+          "eligible_edges_seen": 359593,
+          "sampled_edges": 359593
+        },
+        "best_epoch_validation_only": 33,
+        "metrics": {
+          "roc_auc": 0.8403805000000003,
+          "average_precision": 0.444505867105556,
+          "precision_at_20": 0.75,
+          "recall_at_20": 0.075,
+          "precision_at_100": 0.66,
+          "recall_at_100": 0.33,
+          "precision_at_500": 0.256,
+          "recall_at_500": 0.64
+        },
+        "bootstrap_95ci": {
+          "roc_auc": [
+            0.8028728937499998,
+            0.8770404875000001
+          ],
+          "average_precision": [
+            0.37067368051518085,
+            0.5238823145570896
+          ],
+          "precision_at_20": [
+            0.6,
+            0.95
+          ],
+          "recall_at_20": [
+            0.06,
+            0.095
+          ],
+          "precision_at_100": [
+            0.57,
+            0.75
+          ],
+          "recall_at_100": [
+            0.285,
+            0.375
+          ],
+          "precision_at_500": [
+            0.228,
+            0.282
+          ],
+          "recall_at_500": [
+            0.57,
+            0.705
+          ]
+        },
+        "predictions_file": "data/processed/xblock_baseline_highcap/xblock_phishing_baseline_highcap/run_00_seed_43/predictions_test_pressure.csv"
+      },
+      {
+        "run_id": 0,
+        "seed": 44,
+        "train_positive_count": 200,
+        "train_negative_count": 200,
+        "pos_weight": 1.0,
+        "train_graph": {
+          "node_cap": 12000,
+          "edge_cap": 400000,
+          "sampled_nodes": 6760,
+          "candidate_nodes": 6760,
+          "eligible_edges_seen": 359593,
+          "sampled_edges": 359593
+        },
+        "best_epoch_validation_only": 37,
+        "metrics": {
+          "roc_auc": 0.8431065000000001,
+          "average_precision": 0.4114945231171072,
+          "precision_at_20": 0.75,
+          "recall_at_20": 0.075,
+          "precision_at_100": 0.57,
+          "recall_at_100": 0.285,
+          "precision_at_500": 0.256,
+          "recall_at_500": 0.64
+        },
+        "bootstrap_95ci": {
+          "roc_auc": [
+            0.8024442875,
+            0.8793488437500002
+          ],
+          "average_precision": [
+            0.339560637120947,
+            0.4863771894302054
+          ],
+          "precision_at_20": [
+            0.5487500000000001,
+            0.95
+          ],
+          "recall_at_20": [
+            0.05487500000000001,
+            0.095
+          ],
+          "precision_at_100": [
+            0.47,
+            0.66
+          ],
+          "recall_at_100": [
+            0.235,
+            0.33
+          ],
+          "precision_at_500": [
+            0.23,
+            0.282
+          ],
+          "recall_at_500": [
+            0.575,
+            0.705
+          ]
+        },
+        "predictions_file": "data/processed/xblock_baseline_highcap/xblock_phishing_baseline_highcap/run_00_seed_44/predictions_test_pressure.csv"
+      }
+    ],
+    "limits": "isp=0 is unflagged/unknown, not confirmed safe; labels and current role labels lack as-of dates; Ethereum-only results do not establish transfer to Bitcoin, TRON, or current wallets.",
+    "mean_metrics": {
+      "roc_auc": 0.8531410000000001,
+      "average_precision": 0.441989092338583,
+      "precision_at_20": 0.75,
+      "recall_at_20": 0.075,
+      "precision_at_100": 0.6333333333333333,
+      "recall_at_100": 0.31666666666666665,
+      "precision_at_500": 0.2673333333333333,
+      "recall_at_500": 0.6683333333333333
+    },
+    "roc_auc_ci_comparison_by_seed": {
+      "42": {
+        "train_418_2090": [
+          0.8679229812499997,
+          0.92323303125
+        ],
+        "baseline_highcap": [
+          0.84430529375,
+          0.90596981875
+        ],
+        "overlap": true
+      },
+      "43": {
+        "train_418_2090": [
+          0.8572882062500001,
+          0.91691405625
+        ],
+        "baseline_highcap": [
+          0.8028728937499998,
+          0.8770404875000001
+        ],
+        "overlap": true
+      },
+      "44": {
+        "train_418_2090": [
+          0.8532986125,
+          0.91245055
+        ],
+        "baseline_highcap": [
+          0.8024442875,
+          0.8793488437500002
+        ],
+        "overlap": true
+      }
+    }
+  },
+  "paired_bootstrap": {
+    "evaluation": "paired_seed_average_candidate_minus_control",
+    "candidate": "xblock_phishing_scale_results/run_02",
+    "control": "xblock_phishing_baseline_highcap/run_00",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "alignment": {
+      "wallets": 10200,
+      "unique_addresses_per_run": true,
+      "identical_labels_across_all_runs": true,
+      "positive_wallets": 200,
+      "negative_wallets": 10000
+    },
+    "bootstrap": {
+      "method": "stratified paired wallet bootstrap with replacement",
+      "draws": 1000,
+      "rng_seed": 42,
+      "same_wallet_indices_across_both_models_and_all_seeds_per_draw": true,
+      "confidence_interval": "percentile 95%",
+      "auc_ties": "ROC AUC gives half credit to positive-negative score ties",
+      "precision_at_100_ties": "descending score, then address ascending; bootstrap replicates are wallet occurrences, and identical copies of an address have identical labels",
+      "precision_at_100_resampling": "P@100 is computed on the 100 highest-ranked observations in each resampled draw"
+    },
+    "per_seed_full_sample_metrics": {
+      "42": {
+        "candidate": {
+          "roc_auc": 0.897364,
+          "precision_at_100": 0.71
+        },
+        "control": {
+          "roc_auc": 0.8759359999999999,
+          "precision_at_100": 0.67
+        },
+        "difference_candidate_minus_control": {
+          "roc_auc": 0.021428000000000114,
+          "precision_at_100": 0.039999999999999925,
+          "roc_auc_ci_95_percentile": [
+            0.006823200000000013,
+            0.03903294999999995
+          ],
+          "precision_at_100_ci_95_percentile": [
+            -0.010249999999999992,
+            0.08999999999999997
+          ]
+        }
+      },
+      "43": {
+        "candidate": {
+          "roc_auc": 0.887961,
+          "precision_at_100": 0.61
+        },
+        "control": {
+          "roc_auc": 0.8403805000000003,
+          "precision_at_100": 0.66
+        },
+        "difference_candidate_minus_control": {
+          "roc_auc": 0.04758049999999969,
+          "precision_at_100": -0.050000000000000044,
+          "roc_auc_ci_95_percentile": [
+            0.021232575000000056,
+            0.07455612500000007
+          ],
+          "precision_at_100_ci_95_percentile": [
+            -0.12,
+            0.010000000000000009
+          ]
+        }
+      },
+      "44": {
+        "candidate": {
+          "roc_auc": 0.8853675,
+          "precision_at_100": 0.69
+        },
+        "control": {
+          "roc_auc": 0.8431065000000001,
+          "precision_at_100": 0.57
+        },
+        "difference_candidate_minus_control": {
+          "roc_auc": 0.04226099999999988,
+          "precision_at_100": 0.12,
+          "roc_auc_ci_95_percentile": [
+            0.019162362499999933,
+            0.06589437500000002
+          ],
+          "precision_at_100_ci_95_percentile": [
+            0.040000000000000036,
+            0.20999999999999996
+          ]
+        }
+      }
+    },
+    "seed_average_difference": {
+      "roc_auc": {
+        "estimate": 0.03708983333333323,
+        "ci_95_percentile": [
+          0.02146511666666663,
+          0.05637661666666669
+        ]
+      },
+      "precision_at_100": {
+        "estimate": 0.036666666666666625,
+        "ci_95_percentile": [
+          -0.013416666666666672,
+          0.08333333333333333
+        ]
+      }
+    }
+  }
+}

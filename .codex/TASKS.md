@@ -34,9 +34,9 @@ Status: [x] done, [ ] open. Dates: module freeze 30 Nov 2026, submission 7 Dec 2
 - [x] A16 TOUGH: src/crosschain/funding.py.
 - [x] A17 TOUGH: src/crosschain/exchange.py. (A16-A18 are independent, run in parallel after A15.)
 - [x] A18 TOUGH: src/crosschain/timing.py.
-- [ ] A19 TOUGH: src/crosschain/linker.py. Weighted sum or small sklearn classifier, confidence 0-1.
-- [ ] A20 EASY: tests/test_crosschain_cases.py + docs/CROSSCHAIN_TESTS.md. 5+ hand-built linked and not-linked pairs, each documented as expected vs actual and how it was built (label them hand-built).
-- [ ] A21 TOUGH: tune thresholds on the test cases, run on flagged wallets, write crosschain_matches.{csv,parquet} AND data/exports/cross_chain_clusters.json in Team B's format. AC: all files exist, confidence 0-100, ETH addresses lowercase.
+- [x] A19 TOUGH: src/crosschain/linker.py. Weighted sum or small sklearn classifier, confidence 0-1.
+- [x] A20 EASY: tests/test_crosschain_cases.py + docs/CROSSCHAIN_TESTS.md. 5+ hand-built linked and not-linked pairs, each documented as expected vs actual and how it was built (label them hand-built).
+- [x] A21 TOUGH: verify the fixed funding gate, minimum two positive signals and C>=0.60 on test cases, run on flagged wallets, write crosschain_matches.{csv,parquet} AND data/exports/cross_chain_clusters.json in Team B's format. AC: all files exist, confidence 0-100, ETH addresses lowercase.
 
 ## M6 Delivery
 - [ ] A22 EASY: src/export/reasons.py (plain-English reasons), docs/API_FIELDS.md, docs/MODEL_README.md (how Team C reruns scoring).

@@ -61,5 +61,9 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A17 | coder-deep | src/crosschain/exchange.py | score shared labeled exchange usage
 - [x] A18 | coder-deep | src/crosschain/timing.py | score alignment of outgoing transfer times
 - [x] A18 | coder-deep | src/crosschain/timing.py | normalize Ethereum candidate case consistently with funding and exchange after checker feedback
-- [ ] A30 | coder-deep | docs/metrics/scale_eval.json | paired bootstrap on saved pressure predictions
-- [ ] A15-A18 | coder-deep | docs/CROSSCHAIN_DESIGN.md and src/crosschain | restore original signal parameters
+- [x] A30 | coder-deep | docs/metrics/scale_eval.json | paired bootstrap on saved pressure predictions
+- [x] A15-A18 | coder-deep | docs/CROSSCHAIN_DESIGN.md and src/crosschain | restore original signal parameters
+- [x] A19 | coder-deep | src/crosschain/linker.py | combine corrected signals under the required funding gate and fixed threshold
+- [x] A20 | coder-fast | tests/test_crosschain_cases.py, docs/CROSSCHAIN_TESTS.md | check fixed rule against hand-built linked and rejected pairs
+- [x] A21 | coder-deep | scripts/run_crosschain.py, tests/test_crosschain_export.py, data/exports/crosschain_matches.* and cross_chain_clusters.json | apply fixed rule, count funding availability, and export contract-valid rows including empty results
+- [x] A17 | coder-deep | src/crosschain/exchange.py | remove obsolete 0.25 cap flagged by checker so C applies the only exchange weight

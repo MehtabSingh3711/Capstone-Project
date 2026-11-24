@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 from collections.abc import Mapping
+from math import log
 from typing import Any
 
 import pandas as pd
@@ -14,6 +15,12 @@ _NON_EXCHANGE_ROLE = re.compile(
     r"\b(?:router|bridge|protocol|aggregator|lending|vault|pool|"
     r"delegate|conduit|escrow|mint(?:ing)?|burn)\b",
     re.IGNORECASE,
+)
+_WEIGHTING_DEFINITION = (
+    "weighted Jaccard over normalized exchange labels; N is the number of "
+    "distinct (chain, wallet) entities in reference transactions that interact "
+    "with at least one labeled exchange, and n_e is the number of those "
+    "entities interacting with exchange e; w_e=log((N+1)/(n_e+1))"
 )
 
 
@@ -82,13 +89,51 @@ def _exchange_counterparties(
     return names
 
 
+def _reference_exchange_wallets(
+    transactions: pd.DataFrame, protocols: Mapping[str, Any]
+) -> dict[str, set[tuple[str, str]]]:
+    """Map each labeled exchange to distinct chain-scoped interacting wallets."""
+    required = {"chain", "from_addr", "to_addr", "kind"}
+    if transactions is None or not required.issubset(transactions.columns):
+        return {}
+
+    by_exchange: dict[str, set[tuple[str, str]]] = {}
+    rows = transactions.loc[
+        transactions["chain"].isin(("ethereum", "tron"))
+        & transactions["kind"].isin(("native", "token"))
+    ]
+    for chain, sender, recipient in rows[
+        ["chain", "from_addr", "to_addr"]
+    ].itertuples(index=False, name=None):
+        if pd.isna(sender) or pd.isna(recipient):
+            continue
+        sender, recipient = str(sender), str(recipient)
+        if chain == "ethereum":
+            sender, recipient = sender.lower(), recipient.lower()
+        for exchange_addr, wallet_addr in ((sender, recipient), (recipient, sender)):
+            value = protocols.get(exchange_addr)
+            if value is None and chain == "ethereum":
+                value = next(
+                    (
+                        label
+                        for key, label in protocols.items()
+                        if isinstance(key, str) and key.lower() == exchange_addr
+                    ),
+                    None,
+                )
+            name = _exchange_name(value)
+            if name is not None and wallet_addr != exchange_addr:
+                by_exchange.setdefault(name, set()).add((str(chain), wallet_addr))
+    return by_exchange
+
+
 def exchange_score(
     transactions: pd.DataFrame,
     eth_wallet: str,
     tron_wallet: str,
     protocols: Mapping[str, Any],
 ) -> tuple[float, dict[str, Any]]:
-    """Score shared explicitly labeled exchange counterparties (maximum 0.25)."""
+    """Return weighted Jaccard evidence for shared labeled exchanges."""
     labels = protocols if isinstance(protocols, Mapping) else {}
     eth_names = _exchange_counterparties(
         transactions, "ethereum", eth_wallet, labels
@@ -96,10 +141,26 @@ def exchange_score(
     tron_names = _exchange_counterparties(transactions, "tron", tron_wallet, labels)
     union = eth_names | tron_names
     shared_names = sorted(eth_names & tron_names)
-    score = 0.25 * len(shared_names) / len(union) if union else 0.0
+    reference_wallets = _reference_exchange_wallets(transactions, labels)
+    observed_wallets = set().union(*reference_wallets.values()) if reference_wallets else set()
+    reference_count = len(observed_wallets)
+    weights = {
+        name: log((reference_count + 1) / (len(wallets) + 1))
+        for name, wallets in reference_wallets.items()
+    }
+    weighted_intersection = sum(weights.get(name, 0.0) for name in shared_names)
+    weighted_union = sum(weights.get(name, 0.0) for name in union)
+    score = weighted_intersection / weighted_union if weighted_union > 0.0 else 0.0
     evidence = {
         "shared_names": shared_names,
         "ethereum_exchange_count": len(eth_names),
         "tron_exchange_count": len(tron_names),
+        "reference_wallet_count": reference_count,
+        "exchange_wallet_counts": {
+            name: len(wallets) for name, wallets in sorted(reference_wallets.items())
+        },
+        "weighted_intersection": weighted_intersection,
+        "weighted_union": weighted_union,
+        "weighting_definition": _WEIGHTING_DEFINITION,
     }
     return score, evidence
