@@ -67,3 +67,4 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A20 | coder-fast | tests/test_crosschain_cases.py, docs/CROSSCHAIN_TESTS.md | check fixed rule against hand-built linked and rejected pairs
 - [x] A21 | coder-deep | scripts/run_crosschain.py, tests/test_crosschain_export.py, data/exports/crosschain_matches.* and cross_chain_clusters.json | apply fixed rule, count funding availability, and export contract-valid rows including empty results
 - [x] A17 | coder-deep | src/crosschain/exchange.py | remove obsolete 0.25 cap flagged by checker so C applies the only exchange weight
+- [x] A31 | coder-fast | data/known_bad/bridge_links.csv | add only publicly linked, on-chain verified Ethereum/TRON bridge transfers and measure funding availability
