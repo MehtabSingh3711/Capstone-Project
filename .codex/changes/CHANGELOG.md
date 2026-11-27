@@ -52,7 +52,7 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A13 | checker | src/model/apply.py, tests/model/test_apply.py | separate native and token asset keys in TRON FIFO timing
 - [x] A15 | planner | docs/CROSSCHAIN_DESIGN.md | define funding, timing and exchange evidence and confidence formula
 - [x] A27 | coder-deep | notebooks/xblock_phishing_rgcn_v2_saveouts.ipynb, scripts/rank_eval.py, tests/test_rank_eval.py, docs/metrics/rank_eval.json | preserve per-wallet outputs and evaluate fixed review budgets
-- [ ] A28 | coder-deep | scripts/baselines.py, docs/metrics/baselines_eval.json | compare simpler baselines and role variants on the saved cohorts after A27
+- [x] A28 | coder-deep | notebooks/model_comparison_mlflow.ipynb, .gitignore, docs/metrics/baselines_eval.json, reports/model_comparison.html | validation-only model search, local MLflow tracking and offline terminal report on frozen v2/v3 wallets
 - [ ] A29 | coder-fast | docs/LIMITATIONS.md | document pressure-test, review-budget and baseline results from saved metrics
 - [x] A30 | coder-deep | notebooks/xblock_phishing_rgcn_v3_scale.ipynb, docs/metrics/scale_eval.json | measure Ethereum training-cohort size and imbalance on frozen v2 evaluation data
 - [x] A30 | coder-deep | docs/metrics/scale_eval.json | rerun the 200+200 control at the 400000-edge cap for seeds 42-44
