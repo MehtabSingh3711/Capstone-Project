@@ -74,3 +74,4 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A23 | coder-deep | scripts/run_pipeline.py, docs/LIMITATIONS.md | orchestrate cached scoring and linker stages and document saved evaluation limits
 - [x] A24 | coder-fast | docs/REPORT_TEAM_A.md | summarize risk scoring and the cross-chain results consistently with LIMITATIONS
 - [x] A23 | coder-deep | docs/metrics/crosschain_eval.json, docs/metrics/rank_eval.json | preserve saved evidence for the reported cross-chain and review-budget numbers
+- [x] A25 | coder-fast | scripts/handoff_team_b.py, tests/test_handoff_team_b.py, docs/TEAMB_CROSSCHECK.md | back up and hand off feed; accept an empty list with a notice and run the designated cross-check
