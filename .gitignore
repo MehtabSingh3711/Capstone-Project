@@ -29,8 +29,9 @@ __pycache__/
 !/data/processed/xblock-rgcn-final/xblock_phishing_results/xblock_rgcn_checkpoint.pt
 
 # local-only files
+/.codex/
+/AGENTS.md
 /ResearchPaper.pdf
-/.codex/config.toml
 docs/*STUDY*.md
 docs/*TUTORIAL*.md
 docs/*GUIDE*.md
