@@ -1,0 +1,388 @@
+{
+  "metadata": {
+    "total_transfers_analyzed": 245,
+    "total_flags_raised": 9,
+    "unique_flagged_wallets": 6,
+    "unique_actor_clusters": 1,
+    "protocol_exclusion_filter_applied": true,
+    "generated_at": "2026-10-15T13:31:24.032202+00:00"
+  },
+  "flags": [
+    {
+      "pattern_type": "PING_PONG_LOOP",
+      "severity": "HIGH",
+      "confidence": 0.85,
+      "token_key": "pudgy_penguins:8438",
+      "collection_id": "pudgy_penguins",
+      "collection_name": "Pudgy Penguins",
+      "token_id": "8438",
+      "wallet_a": "0x77e91fdf00f5282187be9096dbd0dc440282d463",
+      "wallet_b": "0x958c41181182e76f221331b2755b77d9e1426a98",
+      "involved_wallets": [
+        "0x77e91fdf00f5282187be9096dbd0dc440282d463",
+        "0x958c41181182e76f221331b2755b77d9e1426a98"
+      ],
+      "tx_hash_forward": "0x1e0d144925e47ac7c0d680d72157fa718caa5a5b8baf40ff134a945acc4c7b15",
+      "tx_hash_reverse": "0x5b0296fc642699ffd94bb19a6e31772ab037f31b26b90b589fcdcd56d8d95d30",
+      "tx_hashes": [
+        "0x1e0d144925e47ac7c0d680d72157fa718caa5a5b8baf40ff134a945acc4c7b15",
+        "0x5b0296fc642699ffd94bb19a6e31772ab037f31b26b90b589fcdcd56d8d95d30"
+      ],
+      "timestamp_forward": "2026-09-19T16:18:59+00:00",
+      "timestamp_reverse": "2026-09-20T06:42:11+00:00",
+      "loop_duration_hours": 14.39,
+      "explanation": "Direct self-trade loop on Pudgy Penguins #8438: Wallet 0x77e91fdf... transferred to 0x958c4118... and returned in 14.39h."
+    },
+    {
+      "pattern_type": "PING_PONG_LOOP",
+      "severity": "HIGH",
+      "confidence": 0.998,
+      "token_key": "azuki:1951",
+      "collection_id": "azuki",
+      "collection_name": "Azuki",
+      "token_id": "1951",
+      "wallet_a": "0x958c41181182e76f221331b2755b77d9e1426a98",
+      "wallet_b": "0xc6c2414d4ab18668704340f25f2227f08142d69c",
+      "involved_wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0xc6c2414d4ab18668704340f25f2227f08142d69c"
+      ],
+      "tx_hash_forward": "0x2a50537c378fb06725db44d1be15bc277c9679e9ec35c74b098276f864b2e5b4",
+      "tx_hash_reverse": "0x96dd41fdff6eb271cbe6858be86b065421b0e4d7807bd390fa8cab452c867215",
+      "tx_hashes": [
+        "0x2a50537c378fb06725db44d1be15bc277c9679e9ec35c74b098276f864b2e5b4",
+        "0x96dd41fdff6eb271cbe6858be86b065421b0e4d7807bd390fa8cab452c867215"
+      ],
+      "timestamp_forward": "2026-09-19T16:23:11+00:00",
+      "timestamp_reverse": "2026-09-19T16:33:47+00:00",
+      "loop_duration_hours": 0.18,
+      "explanation": "Direct self-trade loop on Azuki #1951: Wallet 0x958c4118... transferred to 0xc6c2414d... and returned in 0.18h."
+    },
+    {
+      "pattern_type": "PING_PONG_LOOP",
+      "severity": "HIGH",
+      "confidence": 0.991,
+      "token_key": "azuki:6334",
+      "collection_id": "azuki",
+      "collection_name": "Azuki",
+      "token_id": "6334",
+      "wallet_a": "0x958c41181182e76f221331b2755b77d9e1426a98",
+      "wallet_b": "0xc6c2414d4ab18668704340f25f2227f08142d69c",
+      "involved_wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0xc6c2414d4ab18668704340f25f2227f08142d69c"
+      ],
+      "tx_hash_forward": "0xe48eba92dba0363dee554e9cdbadb0ae6ae2aaa018a856724c1c95ad0f0a9f60",
+      "tx_hash_reverse": "0x493dceab0612fe169645be36306323f76a3f9ee11081674e3eb53f9be73a1797",
+      "tx_hashes": [
+        "0xe48eba92dba0363dee554e9cdbadb0ae6ae2aaa018a856724c1c95ad0f0a9f60",
+        "0x493dceab0612fe169645be36306323f76a3f9ee11081674e3eb53f9be73a1797"
+      ],
+      "timestamp_forward": "2026-09-19T19:11:11+00:00",
+      "timestamp_reverse": "2026-09-19T20:00:23+00:00",
+      "loop_duration_hours": 0.82,
+      "explanation": "Direct self-trade loop on Azuki #6334: Wallet 0x958c4118... transferred to 0xc6c2414d... and returned in 0.82h."
+    },
+    {
+      "pattern_type": "PING_PONG_LOOP",
+      "severity": "HIGH",
+      "confidence": 0.994,
+      "token_key": "azuki:3198",
+      "collection_id": "azuki",
+      "collection_name": "Azuki",
+      "token_id": "3198",
+      "wallet_a": "0x958c41181182e76f221331b2755b77d9e1426a98",
+      "wallet_b": "0xc6c2414d4ab18668704340f25f2227f08142d69c",
+      "involved_wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0xc6c2414d4ab18668704340f25f2227f08142d69c"
+      ],
+      "tx_hash_forward": "0x9e381c5d1bf639df381056cbebb28b777304815b2be1911a8c300a424d2cbf37",
+      "tx_hash_reverse": "0xbfbdf8bce554d1480de6564e18fbb0736d4edca65d89fffd2a1e0d99e49679ce",
+      "tx_hashes": [
+        "0x9e381c5d1bf639df381056cbebb28b777304815b2be1911a8c300a424d2cbf37",
+        "0xbfbdf8bce554d1480de6564e18fbb0736d4edca65d89fffd2a1e0d99e49679ce"
+      ],
+      "timestamp_forward": "2026-09-19T19:26:47+00:00",
+      "timestamp_reverse": "2026-09-19T20:00:23+00:00",
+      "loop_duration_hours": 0.56,
+      "explanation": "Direct self-trade loop on Azuki #3198: Wallet 0x958c4118... transferred to 0xc6c2414d... and returned in 0.56h."
+    },
+    {
+      "pattern_type": "PING_PONG_LOOP",
+      "severity": "HIGH",
+      "confidence": 1.0,
+      "token_key": "doodles:1472",
+      "collection_id": "doodles",
+      "collection_name": "Doodles",
+      "token_id": "1472",
+      "wallet_a": "0x958c41181182e76f221331b2755b77d9e1426a98",
+      "wallet_b": "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8",
+      "involved_wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8"
+      ],
+      "tx_hash_forward": "0x947463b99e3c0264cebb94e888efd238acf5277841f5763a92d26e624e8edf16",
+      "tx_hash_reverse": "0xacf36fe8919e8803c97740cf43203f012b06f39cadbae52363d71e9af86a2db1",
+      "tx_hashes": [
+        "0x947463b99e3c0264cebb94e888efd238acf5277841f5763a92d26e624e8edf16",
+        "0xacf36fe8919e8803c97740cf43203f012b06f39cadbae52363d71e9af86a2db1"
+      ],
+      "timestamp_forward": "2026-09-20T13:03:11+00:00",
+      "timestamp_reverse": "2026-09-20T13:04:59+00:00",
+      "loop_duration_hours": 0.03,
+      "explanation": "Direct self-trade loop on Doodles #1472: Wallet 0x958c4118... transferred to 0x1a71a3ee... and returned in 0.03h."
+    },
+    {
+      "pattern_type": "PING_PONG_LOOP",
+      "severity": "HIGH",
+      "confidence": 1.0,
+      "token_key": "doodles:7998",
+      "collection_id": "doodles",
+      "collection_name": "Doodles",
+      "token_id": "7998",
+      "wallet_a": "0x958c41181182e76f221331b2755b77d9e1426a98",
+      "wallet_b": "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8",
+      "involved_wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8"
+      ],
+      "tx_hash_forward": "0x44b675719faf8b9fcb540f8d9f58f25065699af72b858c7109ac671c7b7529eb",
+      "tx_hash_reverse": "0xe4161bd27902cd23a397717a8d1a280e753bc23499860b2e19dde0f48ee3f3ec",
+      "tx_hashes": [
+        "0x44b675719faf8b9fcb540f8d9f58f25065699af72b858c7109ac671c7b7529eb",
+        "0xe4161bd27902cd23a397717a8d1a280e753bc23499860b2e19dde0f48ee3f3ec"
+      ],
+      "timestamp_forward": "2026-09-20T13:08:23+00:00",
+      "timestamp_reverse": "2026-09-20T13:09:23+00:00",
+      "loop_duration_hours": 0.02,
+      "explanation": "Direct self-trade loop on Doodles #7998: Wallet 0x958c4118... transferred to 0x1a71a3ee... and returned in 0.02h."
+    },
+    {
+      "pattern_type": "CLOSED_RING",
+      "severity": "HIGH",
+      "confidence": 0.942,
+      "token_key": "doodles:4092",
+      "collection_id": "doodles",
+      "collection_name": "Doodles",
+      "token_id": "4092",
+      "ring_length": 3,
+      "involved_wallets": [
+        "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8",
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0x77e91fdf00f5282187be9096dbd0dc440282d463"
+      ],
+      "tx_hashes": [
+        "0x5a72a122d0fd95f48a0c4babc2b67ed0d07a809b97843ffe54bba10e267ac1f7",
+        "0xdcb7b1d98740454c3c968c35a11847f8d3eeb14ef95d5f4eb3e4746a2fede560",
+        "0x7356f9cddc333bafe87fcc9eb4e2e7bd2a0f76bf2a1da8a9fe4cad4cfacfdd94"
+      ],
+      "timestamps": [
+        "2026-09-20T02:03:23+00:00",
+        "2026-09-20T11:42:23+00:00",
+        "2026-09-20T11:46:11+00:00"
+      ],
+      "loop_duration_hours": 9.71,
+      "temporally_ordered": true,
+      "explanation": "Strictly ordered 3-wallet wash ring on Doodles #4092: 0x1a71a3.. \u2192 0x958c41.. \u2192 0x77e91f.. completed in 9.7h."
+    },
+    {
+      "pattern_type": "CLOSED_RING",
+      "severity": "HIGH",
+      "confidence": 0.97,
+      "token_key": "doodles:1313",
+      "collection_id": "doodles",
+      "collection_name": "Doodles",
+      "token_id": "1313",
+      "ring_length": 3,
+      "involved_wallets": [
+        "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8",
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0x77e91fdf00f5282187be9096dbd0dc440282d463"
+      ],
+      "tx_hashes": [
+        "0x777c3b3b3a61321a7f9bc3c307e82a5f0cb388337856d258881a17fe9d9f6870",
+        "0xdcb7b1d98740454c3c968c35a11847f8d3eeb14ef95d5f4eb3e4746a2fede560",
+        "0x80925cd867ab4187e56aa4da59d7fc7c3528802e55998e877739b334a34f57b5"
+      ],
+      "timestamps": [
+        "2026-09-20T06:42:47+00:00",
+        "2026-09-20T11:42:23+00:00",
+        "2026-09-20T11:48:59+00:00"
+      ],
+      "loop_duration_hours": 5.1,
+      "temporally_ordered": true,
+      "explanation": "Strictly ordered 3-wallet wash ring on Doodles #1313: 0x1a71a3.. \u2192 0x958c41.. \u2192 0x77e91f.. completed in 5.1h."
+    },
+    {
+      "pattern_type": "CLOSED_RING",
+      "severity": "CRITICAL",
+      "confidence": 0.999,
+      "token_key": "doodles:1376",
+      "collection_id": "doodles",
+      "collection_name": "Doodles",
+      "token_id": "1376",
+      "ring_length": 4,
+      "involved_wallets": [
+        "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8",
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0xaedce07a16eb2f17977a9b13a800d364e3d62058",
+        "0xb0ec7d3ad2e14429bc6ecd755fa69c69dcf2401a"
+      ],
+      "tx_hashes": [
+        "0xfc156b2e2cfb0cbe4afc0a0788a872e995994ccc79ed3cf3981a81587d47b978",
+        "0xd891f585b550c37b1c294c694e841f2f928d0f2de9be02f570c2983023aff54b",
+        "0xdcb7b1d98740454c3c968c35a11847f8d3eeb14ef95d5f4eb3e4746a2fede560",
+        "0xac31bfd22717636f87e580c2ec281cb7bc40a4528a0456f073a21c7380d8038b"
+      ],
+      "timestamps": [
+        "2026-09-20T11:35:11+00:00",
+        "2026-09-20T11:35:47+00:00",
+        "2026-09-20T11:42:23+00:00",
+        "2026-09-20T11:47:23+00:00"
+      ],
+      "loop_duration_hours": 0.2,
+      "temporally_ordered": true,
+      "explanation": "Strictly ordered 4-wallet wash ring on Doodles #1376: 0x1a71a3.. \u2192 0x958c41.. \u2192 0xaedce0.. \u2192 0xb0ec7d.. completed in 0.2h."
+    }
+  ],
+  "actor_clusters": {
+    "ACTOR-SYNDICATE-01": {
+      "cluster_id": "ACTOR-SYNDICATE-01",
+      "wallet_count": 6,
+      "member_wallets": [
+        "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8",
+        "0x77e91fdf00f5282187be9096dbd0dc440282d463",
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0xaedce07a16eb2f17977a9b13a800d364e3d62058",
+        "0xb0ec7d3ad2e14429bc6ecd755fa69c69dcf2401a",
+        "0xc6c2414d4ab18668704340f25f2227f08142d69c"
+      ],
+      "associated_flags_count": 9,
+      "primary_target_tokens": [
+        "azuki:3198",
+        "azuki:1951",
+        "doodles:1376",
+        "doodles:1313",
+        "doodles:1472",
+        "doodles:4092",
+        "azuki:6334",
+        "pudgy_penguins:8438",
+        "doodles:7998"
+      ],
+      "forensic_classification": "Collusive Wallet Cluster / Sybil Syndicate"
+    }
+  },
+  "wallet_risk_scores": {
+    "0x77e91fdf00f5282187be9096dbd0dc440282d463": {
+      "wallet_address": "0x77e91fdf00f5282187be9096dbd0dc440282d463",
+      "risk_score": 42.19,
+      "risk_tier": "MEDIUM",
+      "flags_count": 3,
+      "patterns_involved": [
+        "CLOSED_RING",
+        "PING_PONG_LOOP"
+      ],
+      "pagerank": 0.0151443
+    },
+    "0x958c41181182e76f221331b2755b77d9e1426a98": {
+      "wallet_address": "0x958c41181182e76f221331b2755b77d9e1426a98",
+      "risk_score": 100.0,
+      "risk_tier": "CRITICAL",
+      "flags_count": 9,
+      "patterns_involved": [
+        "CLOSED_RING",
+        "PING_PONG_LOOP"
+      ],
+      "pagerank": 0.05796014
+    },
+    "0xc6c2414d4ab18668704340f25f2227f08142d69c": {
+      "wallet_address": "0xc6c2414d4ab18668704340f25f2227f08142d69c",
+      "risk_score": 45.38,
+      "risk_tier": "HIGH",
+      "flags_count": 3,
+      "patterns_involved": [
+        "PING_PONG_LOOP"
+      ],
+      "pagerank": 0.01262588
+    },
+    "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8": {
+      "wallet_address": "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8",
+      "risk_score": 85.73,
+      "risk_tier": "CRITICAL",
+      "flags_count": 5,
+      "patterns_involved": [
+        "CLOSED_RING",
+        "PING_PONG_LOOP"
+      ],
+      "pagerank": 0.04153322
+    },
+    "0xaedce07a16eb2f17977a9b13a800d364e3d62058": {
+      "wallet_address": "0xaedce07a16eb2f17977a9b13a800d364e3d62058",
+      "risk_score": 26.1,
+      "risk_tier": "MEDIUM",
+      "flags_count": 1,
+      "patterns_involved": [
+        "CLOSED_RING"
+      ],
+      "pagerank": 0.02253207
+    },
+    "0xb0ec7d3ad2e14429bc6ecd755fa69c69dcf2401a": {
+      "wallet_address": "0xb0ec7d3ad2e14429bc6ecd755fa69c69dcf2401a",
+      "risk_score": 25.24,
+      "risk_tier": "MEDIUM",
+      "flags_count": 1,
+      "patterns_involved": [
+        "CLOSED_RING"
+      ],
+      "pagerank": 0.00522439
+    }
+  },
+  "collection_statistics": {
+    "pudgy_penguins": {
+      "collection_id": "pudgy_penguins",
+      "collection_name": "Pudgy Penguins",
+      "total_transfers": 35,
+      "wash_transfers_count": 2,
+      "total_flags": 1,
+      "ping_pong_count": 1,
+      "closed_ring_count": 0,
+      "shared_funder_count": 0,
+      "unique_wallets_flagged": 2,
+      "estimated_wash_volume_eth": 17.6,
+      "wash_volume_note": "Estimated from collection floor prices; actual on-chain sale prices unavailable in current dataset",
+      "wash_transfer_ratio_pct": 5.71,
+      "primary_pattern": "PING_PONG_LOOP"
+    },
+    "azuki": {
+      "collection_id": "azuki",
+      "collection_name": "Azuki",
+      "total_transfers": 35,
+      "wash_transfers_count": 6,
+      "total_flags": 3,
+      "ping_pong_count": 3,
+      "closed_ring_count": 0,
+      "shared_funder_count": 0,
+      "unique_wallets_flagged": 2,
+      "estimated_wash_volume_eth": 27.0,
+      "wash_volume_note": "Estimated from collection floor prices; actual on-chain sale prices unavailable in current dataset",
+      "wash_transfer_ratio_pct": 17.14,
+      "primary_pattern": "PING_PONG_LOOP"
+    },
+    "doodles": {
+      "collection_id": "doodles",
+      "collection_name": "Doodles",
+      "total_transfers": 35,
+      "wash_transfers_count": 12,
+      "total_flags": 5,
+      "ping_pong_count": 2,
+      "closed_ring_count": 3,
+      "shared_funder_count": 0,
+      "unique_wallets_flagged": 5,
+      "estimated_wash_volume_eth": 19.2,
+      "wash_volume_note": "Estimated from collection floor prices; actual on-chain sale prices unavailable in current dataset",
+      "wash_transfer_ratio_pct": 34.29,
+      "primary_pattern": "CLOSED_RING"
+    }
+  }
+}

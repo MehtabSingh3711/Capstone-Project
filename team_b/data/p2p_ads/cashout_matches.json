@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "generated_at": "2026-10-01T14:31:00.932047+00:00",
+    "analysts": [
+      "Analytics Lead",
+      "Engineering Lead"
+    ],
+    "team": "Risk Analytics Engine (Fake NFT Trades + Cash-Out Matching)",
+    "total_correlations_found": 0,
+    "critical_matches": 0,
+    "high_probability_matches": 0,
+    "medium_matches": 0
+  },
+  "matches": []
+}

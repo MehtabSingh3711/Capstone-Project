@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "evaluation_module": "Cross-Chain & NFT Fraud Correlation",
+    "evaluated_at": "2026-11-29T09:24:13.191771+00:00",
+    "upstream_clusters_available": false,
+    "upstream_clusters_count": 0,
+    "flagged_wallets_screened": 6,
+    "confirmed_overlaps_count": 0,
+    "status": "AWAITING_UPSTREAM_CROSS_CHAIN_FEED"
+  },
+  "findings": {
+    "overlap_count": 0,
+    "high_priority_overlaps": 0,
+    "summary_note": "Upstream cross-chain bridge cluster feed not detected. Cross-check module is initialized and ready for ingest."
+  },
+  "overlapping_actors": []
+}

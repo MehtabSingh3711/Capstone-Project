@@ -1,0 +1,14 @@
+{
+  "run_id": "RUN-20261015-133154",
+  "generated_at": "2026-10-15T13:31:54.923518+00:00",
+  "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "verified_file_hashes": {
+    "data/nft/cleaned_nft_transfers.csv": "22a5b0680f9141bfe8c6633fd486940811823859ddf4c646f36fe707ae974a0e",
+    "data/nft/wash_trade_results.json": "fa93f12919485091c52ea8377222676105d80f75c996a5f9207c8e8e4b2b9653",
+    "data/nft/manual_flag_ground_truth.json": "00955c54411b4e6dae5c7a4dbf92e7acc4c19ec1451e7f0899f5dde9b5a5d80f",
+    "data/p2p_ads/unified_redflag_scores.json": "9fa8674225d35810bd7b80f3abb049692e8c5364af17ae30f1a63bb559be26d0",
+    "data/p2p_ads/cashout_matches_production.json": "2789fcdfdf2f7e61c505b969fa15076b8fce1f71169c5d5cdeb4b1ec9f8d7a4d",
+    "data/p2p_ads/p2p_classifier_model.json": "3e8155603eaf1ca7003bc586015f2a9126bd0f12d009ebbc70c5f93ddbb26d8a",
+    "config/protocols.json": "30aa5a7e557081a86986fd3dc126ae8bacbbf8b1d5683ae5933f1bd30d9f0c39"
+  }
+}

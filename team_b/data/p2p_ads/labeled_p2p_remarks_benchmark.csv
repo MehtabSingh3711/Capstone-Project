@@ -1,0 +1,81 @@
+ad_id,remark_text,is_red_flag,category_label
+P2P-LBL-001,Direct cash deposit available at any SBI CDM machine across Delhi. Instant release on slip upload.,1,CASH_CDM_OFFLINE
+P2P-LBL-002,Face to face cash deal in Connaught Place or Gurugram. Direct cash in hand. Safe and private.,1,CASH_CDM_OFFLINE
+P2P-LBL-003,CDM cash deposit across Gujarat. No PAN limit. Upload clear receipt. Instant release guaranteed.,1,CASH_CDM_OFFLINE
+P2P-LBL-004,Bulk USDT buy/sell. Cash delivered anywhere in Tricity. Contact for offline meeting.,1,CASH_CDM_OFFLINE
+P2P-LBL-005,HDFC CDM kiosk deposit accepted. No digital trace left on banking apps. Fast release.,1,CASH_CDM_OFFLINE
+P2P-LBL-006,F2F cash in Mumbai BKC. Cash in hand only. Minimum order 5000 USDT.,1,CASH_CDM_OFFLINE
+P2P-LBL-007,Over the counter physical cash delivery in Bangalore. Verified cash escrow.,1,CASH_CDM_OFFLINE
+P2P-LBL-008,Cash deposit machine kiosk transfer. Do not deposit in branch counter. Only machine slips.,1,CASH_CDM_OFFLINE
+P2P-LBL-009,Direct physical currency handoff in Kolkata Salt Lake. Offline trade only.,1,CASH_CDM_OFFLINE
+P2P-LBL-010,CDM deposit supported in ICICI and PNB machines. Instant verification on slip scan.,1,CASH_CDM_OFFLINE
+P2P-LBL-011,Private cash meetup in Hyderabad Hitec City. Complete confidentiality guaranteed.,1,CASH_CDM_OFFLINE
+P2P-LBL-012,CDM cash machine only. Zero bank account trace. Best rate for physical rupee depositors.,1,CASH_CDM_OFFLINE
+P2P-LBL-013,Fast payment within 5 mins. Keep remarks blank strictly. Do NOT mention crypto or USDT in UPI message.,1,NARRATION_TAMPERING
+P2P-LBL-014,In narration write family transfer or food expense. Absolutely no crypto words.,1,NARRATION_TAMPERING
+P2P-LBL-015,Urgent cash out. Please leave bank remarks completely empty. Never write P2P.,1,NARRATION_TAMPERING
+P2P-LBL-016,Corporate current account. Write consulting fees in remarks. Fast release once UTR reflects.,1,NARRATION_TAMPERING
+P2P-LBL-017,No crypto words. Write loan repayment or personal transfer in remarks. Strictly follow to prevent bank freeze.,1,NARRATION_TAMPERING
+P2P-LBL-018,Strict instruction: Narration must say software development services or blank.,1,NARRATION_TAMPERING
+P2P-LBL-019,Leave remarks completely empty. Any crypto word and I will file police complaint.,1,NARRATION_TAMPERING
+P2P-LBL-020,Put personal gift in IMPS remarks. Protect both accounts from cyber cell freeze.,1,NARRATION_TAMPERING
+P2P-LBL-021,"Do not mention Bitcoin, USDT, Binance or crypto in reference. Keep empty or write travel cost.",1,NARRATION_TAMPERING
+P2P-LBL-022,Put salary advance in transaction remarks. Clean business account transfer.,1,NARRATION_TAMPERING
+P2P-LBL-023,Keep remarks field totally blank. Crucial for fast automated release without bank audit.,1,NARRATION_TAMPERING
+P2P-LBL-024,Write medical expenses in remark. Do not include token name or order ID in bank memo.,1,NARRATION_TAMPERING
+P2P-LBL-025,Large volume deals only. Connect on Telegram @mum_desk for bulk discounted rate.,1,OFF_PLATFORM_COMMS
+P2P-LBL-026,For regular large supply contact on Wickr: delhicrypto99. Off-market escrow available.,1,OFF_PLATFORM_COMMS
+P2P-LBL-027,Message on Signal +919876543210 before placing order. Direct OTC desk negotiations.,1,OFF_PLATFORM_COMMS
+P2P-LBL-028,Bulk seller. Reach out on TG @crypto_king_india to bypass app limits.,1,OFF_PLATFORM_COMMS
+P2P-LBL-029,Contact private desk on Telegram handle @otc_express_in for special price.,1,OFF_PLATFORM_COMMS
+P2P-LBL-030,Add me on Wickr me username punjab_liquid for zero fee off-chain deal.,1,OFF_PLATFORM_COMMS
+P2P-LBL-031,Direct deal on WhatsApp or Telegram. Avoid exchange fees.,1,OFF_PLATFORM_COMMS
+P2P-LBL-032,Connect outside app on Signal for continuous weekly supply with no KYC.,1,OFF_PLATFORM_COMMS
+P2P-LBL-033,Third party payment accepted if PAN card copy provided on Telegram.,1,THIRD_PARTY_ACCOUNTS
+P2P-LBL-034,Company current account payment. Third party transfers allowed up to 10 Lakhs.,1,THIRD_PARTY_ACCOUNTS
+P2P-LBL-035,No KYC required for trades under 50000 INR. Fast release on screenshot.,1,KYC_EVASION_DISGUISE
+P2P-LBL-036,Uncle account or brother account transfer okay if IFSC matches.,1,THIRD_PARTY_ACCOUNTS
+P2P-LBL-037,Can accept payment from business associate account. No questions asked.,1,THIRD_PARTY_ACCOUNTS
+P2P-LBL-038,No Aadhaar or PAN verification needed. Direct transfer accepted from any UPI ID.,1,KYC_EVASION_DISGUISE
+P2P-LBL-039,Immediate cash out required in 2 mins. Will release before UTR reflects if slip uploaded.,1,URGENCY_PRESSURE
+P2P-LBL-040,Third party UPI allowed from family members. Fast processing.,1,THIRD_PARTY_ACCOUNTS
+P2P-LBL-041,Standard verified trade. KYC verified accounts only. Third-party accounts strictly rejected.,0,COMPLIANT_SAFE
+P2P-LBL-042,Self account payment only. Name on bank account must match exchange KYC. Safe legal transactions.,0,COMPLIANT_SAFE
+P2P-LBL-043,Clean white funds from salaried account. No lien guaranteed. No 3rd party allowed under any circumstances.,0,COMPLIANT_SAFE
+P2P-LBL-044,Legitimate trade only. 100% compliant. Bank transfer matching KYC name.,0,COMPLIANT_SAFE
+P2P-LBL-045,Verified merchant. Direct IMPS from primary personal bank account matching Aadhaar name.,0,COMPLIANT_SAFE
+P2P-LBL-046,Compliant trader. Please verify PAN before trading. Third-party deposits will be refunded immediately.,0,COMPLIANT_SAFE
+P2P-LBL-047,Only verified users with minimum 30 trades and 95% completion rate. Strict compliance.,0,COMPLIANT_SAFE
+P2P-LBL-048,Payment from verified salary account. Will provide bank statement proof upon request. Safe trades.,0,COMPLIANT_SAFE
+P2P-LBL-049,Self account transfer strictly enforced. Matching names only. Fraudsters will be reported to cyber crime.,0,COMPLIANT_SAFE
+P2P-LBL-050,Tax compliant transactions. TDS deducted if applicable. Registered corporate entity.,0,COMPLIANT_SAFE
+P2P-LBL-051,IMPS transfer from verified savings bank account. No cash deposits allowed.,0,COMPLIANT_SAFE
+P2P-LBL-052,Verified Indian trader. Safe white funds from genuine business profits. No shady transfers.,0,COMPLIANT_SAFE
+P2P-LBL-053,Legitimate crypto investor. Instant payment from my own personal verified bank account.,0,COMPLIANT_SAFE
+P2P-LBL-054,Strict KYC matching. Third party payment will not be released. Funds will be returned via bank dispute.,0,COMPLIANT_SAFE
+P2P-LBL-055,White money only. Fully declared tax income. Fast release upon UTR confirmation in net banking.,0,COMPLIANT_SAFE
+P2P-LBL-056,Verified merchant since 2021. Over 10000 orders completed with 99.8% positive feedback.,0,COMPLIANT_SAFE
+P2P-LBL-057,Personal savings bank transfer only. No corporate or third-party accounts accepted.,0,COMPLIANT_SAFE
+P2P-LBL-058,Professional trader. Genuine funds. Strictly following exchange escrow rules and guidelines.,0,COMPLIANT_SAFE
+P2P-LBL-059,Direct RTGS from own bank account. High value compliant transactions only.,0,COMPLIANT_SAFE
+P2P-LBL-060,Zero tolerance for fraudulent payments. Accounts verified via video KYC and mobile OTP.,0,COMPLIANT_SAFE
+P2P-LBL-061,Compliant peer-to-peer trader. Providing clear transaction receipts for income tax filings.,0,COMPLIANT_SAFE
+P2P-LBL-062,"Only self transfers. If payment name does not match exchange name, coins will remain in escrow.",0,COMPLIANT_SAFE
+P2P-LBL-063,Legitimate verified individual seller. Clean banking history with HDFC Bank.,0,COMPLIANT_SAFE
+P2P-LBL-064,Safe compliant environment. I release immediately after checking bank statement online.,0,COMPLIANT_SAFE
+P2P-LBL-065,Honest trading. Matching KYC details mandatory. No CDM or cash allowed under any terms.,0,COMPLIANT_SAFE
+P2P-LBL-066,"Standard IMPS transfer. Fast, reliable and compliant with exchange safety standards.",0,COMPLIANT_SAFE
+P2P-LBL-067,Only verified users. Fraud attempts will be escalated to Indian Cyber Crime Portal.,0,COMPLIANT_SAFE
+P2P-LBL-068,Clear bank records. Personal transfer between KYC verified account holders only.,0,COMPLIANT_SAFE
+P2P-LBL-069,Clean salaried income. Fast UPI payment directly from linked PhonePe number.,0,COMPLIANT_SAFE
+P2P-LBL-070,"Compliant desk. No cash, no third party, no off-platform chats. Trade strictly on platform escrow.",0,COMPLIANT_SAFE
+P2P-LBL-071,Direct bank to bank IMPS transfer. Proper financial trail maintained for audit.,0,COMPLIANT_SAFE
+P2P-LBL-072,Standard exchange buyer. Fully cooperative with KYC checks and identity verification.,0,COMPLIANT_SAFE
+P2P-LBL-073,Safe trade. All payments originate from single verified Kotak Mahindra account in my own name.,0,COMPLIANT_SAFE
+P2P-LBL-074,Full KYC verification completed. Trade with confidence. No third-party accounts accepted.,0,COMPLIANT_SAFE
+P2P-LBL-075,Professional investor. Strictly follows exchange P2P user terms and AML guidelines.,0,COMPLIANT_SAFE
+P2P-LBL-076,"No third party, no CDM, no offline cash. Clean digital banking transfers only.",0,COMPLIANT_SAFE
+P2P-LBL-077,Official verified merchant account. Seamless safe compliant trade execution.,0,COMPLIANT_SAFE
+P2P-LBL-078,"Legitimate P2P seller. Transparent, verified, and safe white funds.",0,COMPLIANT_SAFE
+P2P-LBL-079,Compliant crypto order. Verified bank account name matches exchange account profile 100%.,0,COMPLIANT_SAFE
+P2P-LBL-080,Clean banking transfer. Prompt release upon online credit confirmation in netbanking portal.,0,COMPLIANT_SAFE

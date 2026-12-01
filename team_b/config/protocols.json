@@ -1,0 +1,22 @@
+{
+  "description": "Centralized registry of automated protocol contracts, exchange routers, lending vaults, and escrow/burn addresses to prevent false positive wash-trading flags.",
+  "version": "2.0.0",
+  "updated_at": "2026-10-04",
+  "protocols": {
+    "0x29469395eaf6f95920e59f858042f0e28d98a20b": "Blur: Blend Lending Router",
+    "0x000000000000ad05ccc4f10045630fb830b95127": "Blur: Exchange 1.0",
+    "0x39da4154b2dd0d82471b191a970391b40d423190": "Blur: Pool",
+    "0xb2ecfe4e4f6138a66b29990e5579f64bf6895393": "Blur: Execution Delegate",
+    "0x00000000000000adc04c56bf30ac9d3c0aaf14dc": "OpenSea: Seaport 1.5",
+    "0x0000000000000068f116a894984e2db1123eb395": "OpenSea: Seaport 1.6",
+    "0x00000000006c3852cbef3e08e8df289169ede581": "OpenSea: Seaport 1.1",
+    "0x1e0049783f008a0085193e00003d00cd54003c71": "OpenSea: Conduit",
+    "0x59728544b08ab483533076417fbbb2fd0b17ce3a": "LooksRare: Exchange 1.0",
+    "0x0000000000e655fae4d56241588680f86b3b2c71": "LooksRare: Exchange V2",
+    "0x74312363e45dc7983c72cc51697784c741814979": "X2Y2: Exchange",
+    "0x49960769aa50b533aa628acdaa054bd5263d0d42": "Moonbirds: Nesting / Escrow Contract",
+    "0x0000000000000000000000000000000000000000": "Null Address (Minting Hub)",
+    "0x000000000000000000000000000000000000dead": "Burn Address (0xdead)",
+    "0x0000000000000000000000000000000000000001": "Burn Address (0x1)"
+  }
+}

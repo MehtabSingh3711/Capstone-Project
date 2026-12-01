@@ -1,0 +1,7 @@
+wallet_address,wash_risk_score,wash_risk_tier,wash_flags_count,is_ofac_sanctioned,is_known_service,service_label,compliance_status,sanction_entity,sanction_program
+0x77e91fdf00f5282187be9096dbd0dc440282d463,42.19,MEDIUM,3,False,False,,CLEAR,,
+0x958c41181182e76f221331b2755b77d9e1426a98,100.0,CRITICAL,9,False,False,,CLEAR,,
+0xc6c2414d4ab18668704340f25f2227f08142d69c,45.38,HIGH,3,False,False,,CLEAR,,
+0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8,85.73,CRITICAL,5,False,False,,CLEAR,,
+0xaedce07a16eb2f17977a9b13a800d364e3d62058,26.1,MEDIUM,1,False,False,,CLEAR,,
+0xb0ec7d3ad2e14429bc6ecd755fa69c69dcf2401a,25.24,MEDIUM,1,False,False,,CLEAR,,

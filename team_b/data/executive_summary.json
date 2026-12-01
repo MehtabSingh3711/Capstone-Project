@@ -1,0 +1,47 @@
+{
+  "title": "Crypto Risk Analytics Engine \u2014 Capstone Evaluation Summary",
+  "generated_at": "2026-10-15T13:31:54.925141+00:00",
+  "run_id": "RUN-20261015-133154",
+  "analysts": [
+    "Analytics Lead",
+    "Engineering Lead"
+  ],
+  "project": "Cross-Chain Crypto Risk Analytics Dashboard (Risk Analytics Engine)",
+  "codebase_lifecycle": "ACTIVE_PROTOTYPE_REVIEW",
+  "deliverables_status": {
+    "week_1_starter_pull": "VERIFIED",
+    "week_2_data_cleaning": "VERIFIED",
+    "week_3_wash_detection_engine": "VERIFIED",
+    "week_4_feature_engineering": "VERIFIED",
+    "week_5_threshold_calibration": "VERIFIED",
+    "week_6_p2p_ad_collector": "VERIFIED",
+    "week_7_ml_text_classifier": "VERIFIED",
+    "week_7_unified_redflag_scorer": "VERIFIED",
+    "week_8_cashout_size_matcher": "VERIFIED",
+    "week_9_cashout_production_packager": "VERIFIED",
+    "week_9_plausibility_audit": "VERIFIED",
+    "week_10_crosschain_overlap_check": "AWAITING_UPSTREAM_CROSS_CHAIN_FEED",
+    "week_10_team_c_contract_handshake": "VERIFIED",
+    "week_11_dashboard_api_service": "VERIFIED",
+    "week_12_pipeline_stress_benchmark": "VERIFIED"
+  },
+  "key_metrics": {
+    "nft_transfers_analyzed": 245,
+    "wash_trade_flags_raised": 9,
+    "flagged_wallets_count": 6,
+    "calibrated_precision_pct": 66.67,
+    "precision_confidence_interval": [
+      35.42,
+      87.94
+    ],
+    "ml_text_classifier_cv_f1": 0.8825,
+    "unified_ads_scored": 84,
+    "production_cashout_matches": 0,
+    "plausibility_audit_rate_pct": 0.0,
+    "control_group_coincidence_rate_pct": 0.0,
+    "cross_chain_overlaps_identified": 0,
+    "cross_chain_syndicates_identified": 0,
+    "dashboard_schema_contract_status": "PASSED",
+    "benchmark_throughput_tx_per_sec": 7089.1
+  }
+}

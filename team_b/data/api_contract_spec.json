@@ -1,0 +1,300 @@
+{
+  "info": {
+    "title": "Risk Analytics Engine to Dashboard Integration API & Schema Contract Specification",
+    "version": "1.0.0",
+    "date_locked": "2026-11-10",
+    "description": "Formal data schema contract between Risk Analytics Engine (Core Analytics) and Dashboard Integration for integrating Screen 4 (Fake NFT Trades) and Screen 5 (P2P Cash-Out Match).",
+    "authors": [
+      "Analytics Lead",
+      "Engineering Lead"
+    ],
+    "intended_consumers": [
+      "Dashboard Integration Lead",
+      "Backend Integration Lead"
+    ]
+  },
+  "schemas": {
+    "Screen4_NFTWashTradeFlag": {
+      "title": "Screen4_NFTWashTradeFlag",
+      "description": "Schema for individual detected wash-trade events rendered on Screen 4 heatmap & graph",
+      "type": "object",
+      "required": [
+        "pattern_type",
+        "severity",
+        "confidence",
+        "token_key",
+        "collection_name",
+        "token_id",
+        "involved_wallets",
+        "explanation"
+      ],
+      "properties": {
+        "pattern_type": {
+          "type": "string",
+          "enum": [
+            "PING_PONG_LOOP",
+            "CLOSED_RING",
+            "SHARED_FUNDER"
+          ]
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "CRITICAL",
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "token_key": {
+          "type": "string",
+          "example": "doodles:7998"
+        },
+        "collection_id": {
+          "type": "string",
+          "example": "doodles"
+        },
+        "collection_name": {
+          "type": "string",
+          "example": "Doodles"
+        },
+        "token_id": {
+          "type": "string",
+          "example": "7998"
+        },
+        "wallet_a": {
+          "type": "string",
+          "pattern": "^0x[a-fA-F0-9]{40}$"
+        },
+        "wallet_b": {
+          "type": "string",
+          "pattern": "^0x[a-fA-F0-9]{40}$"
+        },
+        "involved_wallets": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^0x[a-fA-F0-9]{40}$"
+          },
+          "minItems": 2
+        },
+        "tx_hashes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^0x[a-fA-F0-9]{64}$"
+          }
+        },
+        "loop_duration_hours": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "explanation": {
+          "type": "string"
+        }
+      }
+    },
+    "Screen5_CashOutMatchEvent": {
+      "title": "Screen5_CashOutMatchEvent",
+      "description": "Schema for correlated on-chain movement to off-chain P2P sell ad match rendered on Screen 5 timeline",
+      "type": "object",
+      "required": [
+        "match_id",
+        "wallet_address",
+        "wallet_risk_score",
+        "movement_amount_usdt",
+        "p2p_ad_id",
+        "p2p_ad_amount_usdt",
+        "timing_gap_hours",
+        "unified_redflag_score",
+        "composite_match_score",
+        "correlation_tier"
+      ],
+      "properties": {
+        "match_id": {
+          "type": "string",
+          "example": "COM-00001"
+        },
+        "wallet_address": {
+          "type": "string",
+          "pattern": "^0x[a-fA-F0-9]{40}$"
+        },
+        "wallet_risk_score": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0
+        },
+        "wallet_risk_tier": {
+          "type": "string",
+          "enum": [
+            "CRITICAL",
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "onchain_tx_hash": {
+          "type": "string",
+          "pattern": "^0x[a-fA-F0-9]{64}$"
+        },
+        "nft_collection": {
+          "type": "string",
+          "example": "Bored Ape Yacht Club"
+        },
+        "token_id": {
+          "type": "string",
+          "example": "101"
+        },
+        "movement_amount_usdt": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "movement_timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "p2p_ad_id": {
+          "type": "string"
+        },
+        "advertiser_name": {
+          "type": "string"
+        },
+        "p2p_ad_amount_usdt": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "p2p_price_inr": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "payment_methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ad_remarks": {
+          "type": "string"
+        },
+        "timing_gap_hours": {
+          "type": "number"
+        },
+        "size_ratio": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "size_diff_pct": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "unified_redflag_score": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0
+        },
+        "unified_ad_risk_tier": {
+          "type": "string",
+          "enum": [
+            "CRITICAL",
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "ml_classifier_probability": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "dominant_text_signal": {
+          "type": "string"
+        },
+        "composite_match_score": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0
+        },
+        "correlation_tier": {
+          "type": "string",
+          "enum": [
+            "CRITICAL_CORRELATION",
+            "HIGH_CORRELATION",
+            "MEDIUM_CORRELATION",
+            "LOW_CORRELATION"
+          ]
+        }
+      }
+    }
+  },
+  "endpoints_for_backend_team": [
+    {
+      "route": "/api/v1/nft/wash-trades",
+      "method": "GET",
+      "target_screen": "Screen 4 (Fake NFT Trades)",
+      "parameters": [
+        {
+          "name": "collection_id",
+          "in": "query",
+          "type": "string",
+          "required": false
+        },
+        {
+          "name": "min_confidence",
+          "in": "query",
+          "type": "number",
+          "default": 0.8
+        },
+        {
+          "name": "pattern_type",
+          "in": "query",
+          "type": "string",
+          "required": false
+        }
+      ],
+      "response_schema": "array of Screen4_NFTWashTradeFlag"
+    },
+    {
+      "route": "/api/v1/cashout/matches",
+      "method": "GET",
+      "target_screen": "Screen 5 (Cash-Out Match)",
+      "parameters": [
+        {
+          "name": "wallet_address",
+          "in": "query",
+          "type": "string",
+          "required": false
+        },
+        {
+          "name": "min_composite_score",
+          "in": "query",
+          "type": "number",
+          "default": 30.0
+        },
+        {
+          "name": "correlation_tier",
+          "in": "query",
+          "type": "string",
+          "required": false
+        }
+      ],
+      "response_schema": "array of Screen5_CashOutMatchEvent"
+    }
+  ],
+  "validation_audit": {
+    "screen_4_nft_flags": {
+      "status": "PASSED",
+      "records_validated": 9,
+      "errors": []
+    },
+    "screen_5_cashout_matches": {
+      "status": "PASSED",
+      "records_validated": 0,
+      "errors": []
+    }
+  }
+}

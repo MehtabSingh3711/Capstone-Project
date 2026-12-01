@@ -1,0 +1,51 @@
+[
+  {
+    "collection_id": "azuki",
+    "name": "Azuki",
+    "contract_address": "0xed5af388653567af2f388e6224dc7c4b3241c544",
+    "standard": "ERC721",
+    "rationale": "High secondary market liquidity, widely traded by global and Indian high-net-worth crypto traders; documented wash-trading loops in literature."
+  },
+  {
+    "collection_id": "bored_ape_yacht_club",
+    "name": "Bored Ape Yacht Club",
+    "contract_address": "0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d",
+    "standard": "ERC721",
+    "rationale": "Benchmark blue-chip asset; heavy capital velocity and collateralized lending usage; key target for tracing capital flight."
+  },
+  {
+    "collection_id": "mutant_ape_yacht_club",
+    "name": "Mutant Ape Yacht Club",
+    "contract_address": "0x60e4d786628fea6478f785a6d7e704777c86a7c6",
+    "standard": "ERC721",
+    "rationale": "High daily transaction volume, broad holder distribution, frequent zero-fee peer-to-peer transfers."
+  },
+  {
+    "collection_id": "doodles",
+    "name": "Doodles",
+    "contract_address": "0x8a90cab2b38dba80c64b7734e58ee1db38b8992e",
+    "standard": "ERC721",
+    "rationale": "Active community with well-documented price oscillation cycles and secondary marketplace transfers."
+  },
+  {
+    "collection_id": "pudgy_penguins",
+    "name": "Pudgy Penguins",
+    "contract_address": "0xbd3531da5cf5857e7cfaa92426877b022e612cf8",
+    "standard": "ERC721",
+    "rationale": "Sustained trading volume throughout 2024-2025; ideal for testing cycle detection algorithms against continuous genuine volume."
+  },
+  {
+    "collection_id": "moonbirds",
+    "name": "Moonbirds",
+    "contract_address": "0x23581767a106ae21c074b2276d25e5c3e136a68b",
+    "standard": "ERC721",
+    "rationale": "High-profile PFP collection with significant secondary market activity and documented wash-trading incidents; relevant for cycle detection testing."
+  },
+  {
+    "collection_id": "otherdeed",
+    "name": "Otherdeed for Otherside",
+    "contract_address": "0x34d85c9CDeB23FA97cb08333b511ac86E1C4E258",
+    "standard": "ERC721",
+    "rationale": "Massive supply (100,000 tokens) with high incidence of rapid back-and-forth transfers and low-gas bulk routing."
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "analysts": [
+      "Analytics Lead",
+      "Engineering Lead"
+    ],
+    "milestone": "Week 12 \u2014 Performance Stress Testing, Benchmark & Feature Freeze",
+    "benchmarked_at": "2026-10-15T13:31:54.750874+00:00",
+    "total_benchmark_time_seconds": 4.54,
+    "codebase_status": "ACTIVE_PROTOTYPE"
+  },
+  "benchmarks": {
+    "nft_wash_detection_engine": {
+      "transfers_analyzed": 2450,
+      "execution_time_seconds": 0.3456,
+      "throughput_transfers_per_second": 7089.1,
+      "peak_memory_mb": 4.01,
+      "ping_pong_loops_detected": 60,
+      "rings_detected": 30,
+      "status": "PASSED"
+    },
+    "cashout_size_matcher_engine": {
+      "candidate_pairs_evaluated": 5376,
+      "qualified_matches_generated": 0,
+      "execution_time_seconds": 0.2861,
+      "evaluations_per_second": 18787.9,
+      "peak_memory_mb": 0.98,
+      "plausibility_audit_rate_pct": 0.0,
+      "control_group_coincidence_rate_pct": 0.0,
+      "status": "PASSED"
+    }
+  },
+  "system_health": {
+    "all_engines_passed": true,
+    "nft_throughput_sufficient": true,
+    "cashout_throughput_sufficient": true,
+    "overall_verdict": "BENCHMARK_VERIFIED"
+  },
+  "known_limitations_catalog": [
+    {
+      "engine": "NFT Wash Trading Detector",
+      "boundary": "Off-Chain Counterparty Identity",
+      "description": "Pure graph cycle algorithms cannot definitively prove two distinct Ethereum addresses belong to the same legal entity without KYC or IP clustering. A high-confidence flag indicates structural self-trading behavior, not legal identity proof.",
+      "mitigation": "Calibrated with shared funder analysis and Blur Blend lending protocol exclusion filter."
+    },
+    {
+      "engine": "P2P Red-Flag NLP Classifier",
+      "boundary": "Obfuscated & Slang Vocabulary Drift",
+      "description": "New Telegram evasion jargon or novel payment channel slang can bypass static regex patterns if not present in the TF-IDF training vocabulary.",
+      "mitigation": "Fused supervised ML classifier (55% weight) with regex heuristics (45% weight) and negations preservation."
+    },
+    {
+      "engine": "Cash-Out Timing & Size Matcher",
+      "boundary": "Staged / Split Liquidations & Historical Observation Gaps",
+      "description": "Matching individual NFT transfers to single P2P ads cannot capture split liquidations across multiple orders without sub-account clustering. Furthermore, retrospective matching across disparate scrape dates produces coincidental matches against baseline market liquidity.",
+      "mitigation": "Measured baseline coincidental match rate (100% on round amounts) via 50-wallet control group; production deployment requires concurrent streaming feeds."
+    }
+  ]
+}

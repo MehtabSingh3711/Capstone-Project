@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "generated_at": "2026-10-15T13:31:41.500202+00:00",
+    "analysts": [
+      "Analytics Lead",
+      "Engineering Lead"
+    ],
+    "team": "Risk Analytics Engine (Fake NFT Trades + Cash-Out Matching)",
+    "total_wallets_checked": 6,
+    "ofac_watchlist_size": 7,
+    "direct_sanction_hits": 0,
+    "known_service_hits": 0
+  },
+  "evaluations": [
+    {
+      "wallet_address": "0x77e91fdf00f5282187be9096dbd0dc440282d463",
+      "wash_risk_score": 42.19,
+      "wash_risk_tier": "MEDIUM",
+      "wash_flags_count": 3,
+      "is_ofac_sanctioned": false,
+      "sanction_details": null,
+      "is_known_service": false,
+      "service_label": null,
+      "compliance_status": "CLEAR"
+    },
+    {
+      "wallet_address": "0x958c41181182e76f221331b2755b77d9e1426a98",
+      "wash_risk_score": 100.0,
+      "wash_risk_tier": "CRITICAL",
+      "wash_flags_count": 9,
+      "is_ofac_sanctioned": false,
+      "sanction_details": null,
+      "is_known_service": false,
+      "service_label": null,
+      "compliance_status": "CLEAR"
+    },
+    {
+      "wallet_address": "0xc6c2414d4ab18668704340f25f2227f08142d69c",
+      "wash_risk_score": 45.38,
+      "wash_risk_tier": "HIGH",
+      "wash_flags_count": 3,
+      "is_ofac_sanctioned": false,
+      "sanction_details": null,
+      "is_known_service": false,
+      "service_label": null,
+      "compliance_status": "CLEAR"
+    },
+    {
+      "wallet_address": "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8",
+      "wash_risk_score": 85.73,
+      "wash_risk_tier": "CRITICAL",
+      "wash_flags_count": 5,
+      "is_ofac_sanctioned": false,
+      "sanction_details": null,
+      "is_known_service": false,
+      "service_label": null,
+      "compliance_status": "CLEAR"
+    },
+    {
+      "wallet_address": "0xaedce07a16eb2f17977a9b13a800d364e3d62058",
+      "wash_risk_score": 26.1,
+      "wash_risk_tier": "MEDIUM",
+      "wash_flags_count": 1,
+      "is_ofac_sanctioned": false,
+      "sanction_details": null,
+      "is_known_service": false,
+      "service_label": null,
+      "compliance_status": "CLEAR"
+    },
+    {
+      "wallet_address": "0xb0ec7d3ad2e14429bc6ecd755fa69c69dcf2401a",
+      "wash_risk_score": 25.24,
+      "wash_risk_tier": "MEDIUM",
+      "wash_flags_count": 1,
+      "is_ofac_sanctioned": false,
+      "sanction_details": null,
+      "is_known_service": false,
+      "service_label": null,
+      "compliance_status": "CLEAR"
+    }
+  ]
+}

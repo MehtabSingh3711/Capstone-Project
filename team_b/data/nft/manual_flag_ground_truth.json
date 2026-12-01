@@ -1,0 +1,107 @@
+{
+  "audit_metadata": {
+    "auditor": "Team B Forensic Validation",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "methodology": "Manual Etherscan transaction inspection of 6 of 9 candidate flags (66.7% sample audited; 3 closed rings unverified)",
+    "total_audited": 6,
+    "total_candidate_flags": 9
+  },
+  "ground_truth_ledger": [
+    {
+      "token_key": "doodles:7998",
+      "collection": "Doodles",
+      "token_id": "7998",
+      "wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8"
+      ],
+      "duration_hours": 0.02,
+      "tx_forward": "0x44b675719faf8b9fcb540f8d9f58f25065699af72b858c7109ac671c7b7529eb",
+      "tx_reverse": "0xe4161bd27902cd23a397717a8d1a280e753bc23499860b2e19dde0f48ee3f3ec",
+      "etherscan_url": "https://etherscan.io/tx/0x44b675719faf8b9fcb540f8d9f58f25065699af72b858c7109ac671c7b7529eb",
+      "verdict": "CONFIRMED_CIRCULAR_TRANSFER",
+      "is_wash_trade": true,
+      "audit_notes": "60-second round-trip transfer between 0x958c and 0x1a71; circular transfer confirmed; intent not proven."
+    },
+    {
+      "token_key": "doodles:1472",
+      "collection": "Doodles",
+      "token_id": "1472",
+      "wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0x1a71a3ee9efda7acecf9693c0f270ea95d76f9f8"
+      ],
+      "duration_hours": 0.03,
+      "tx_forward": "0x947463b99e3c0264cebb94e888efd238acf5277841f5763a92d26e624e8edf16",
+      "tx_reverse": "0xacf36fe8919e8803c97740cf43203f012b06f39cadbae52363d71e9af86a2db1",
+      "etherscan_url": "https://etherscan.io/tx/0x947463b99e3c0264cebb94e888efd238acf5277841f5763a92d26e624e8edf16",
+      "verdict": "CONFIRMED_CIRCULAR_TRANSFER",
+      "is_wash_trade": true,
+      "audit_notes": "108-second round-trip transfer between 0x958c and 0x1a71 mirroring #7998 pattern; circular transfer confirmed; intent not proven."
+    },
+    {
+      "token_key": "azuki:1951",
+      "collection": "Azuki",
+      "token_id": "1951",
+      "wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0xc6c2414d4ab18668704340f25f2227f08142d69c"
+      ],
+      "duration_hours": 0.18,
+      "tx_forward": "0x2a50537c378fb06725db44d1be15bc277c9679e9ec35c74b098276f864b2e5b4",
+      "tx_reverse": "0x96dd41fdff6eb271cbe6858be86b065421b0e4d7807bd390fa8cab452c867215",
+      "etherscan_url": "https://etherscan.io/tx/0x2a50537c378fb06725db44d1be15bc277c9679e9ec35c74b098276f864b2e5b4",
+      "verdict": "CONFIRMED_CIRCULAR_TRANSFER",
+      "is_wash_trade": true,
+      "audit_notes": "10-minute round trip between 0x958c and 0xc6c2; circular transfer confirmed; intent not proven."
+    },
+    {
+      "token_key": "azuki:6334",
+      "collection": "Azuki",
+      "token_id": "6334",
+      "wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0xc6c2414d4ab18668704340f25f2227f08142d69c"
+      ],
+      "duration_hours": 0.82,
+      "tx_forward": "0xe48eba92dba0363dee554e9cdbadb0ae6ae2aaa018a856724c1c95ad0f0a9f60",
+      "tx_reverse": "0x493dceab0612fe169645be36306323f76a3f9ee11081674e3eb53f9be73a1797",
+      "etherscan_url": "https://etherscan.io/tx/0xe48eba92dba0363dee554e9cdbadb0ae6ae2aaa018a856724c1c95ad0f0a9f60",
+      "verdict": "CONFIRMED_CIRCULAR_TRANSFER",
+      "is_wash_trade": true,
+      "audit_notes": "49-minute loop (reverse transfer landed in the same block/batch window at 20:00:23 UTC as the return transfer of #3198); circular transfer confirmed; intent not proven."
+    },
+    {
+      "token_key": "azuki:3198",
+      "collection": "Azuki",
+      "token_id": "3198",
+      "wallets": [
+        "0x958c41181182e76f221331b2755b77d9e1426a98",
+        "0xc6c2414d4ab18668704340f25f2227f08142d69c"
+      ],
+      "duration_hours": 0.56,
+      "tx_forward": "0x9e381c5d1bf639df381056cbebb28b777304815b2be1911a8c300a424d2cbf37",
+      "tx_reverse": "0xbfbdf8bce554d1480de6564e18fbb0736d4edca65d89fffd2a1e0d99e49679ce",
+      "etherscan_url": "https://etherscan.io/tx/0x9e381c5d1bf639df381056cbebb28b777304815b2be1911a8c300a424d2cbf37",
+      "verdict": "CONFIRMED_CIRCULAR_TRANSFER",
+      "is_wash_trade": true,
+      "audit_notes": "33-minute loop returned to 0x958c in batch with #6334; circular transfer confirmed; intent not proven."
+    },
+    {
+      "token_key": "pudgy_penguins:8438",
+      "collection": "Pudgy Penguins",
+      "token_id": "8438",
+      "wallets": [
+        "0x77e91fdf00f5282187be9096dbd0dc440282d463",
+        "0x958c41181182e76f221331b2755b77d9e1426a98"
+      ],
+      "duration_hours": 14.39,
+      "tx_forward": "0x1e0d144925e47ac7c0d680d72157fa718caa5a5b8baf40ff134a945acc4c7b15",
+      "tx_reverse": "0x5b0296fc642699ffd94bb19a6e31772ab037f31b26b90b589fcdcd56d8d95d30",
+      "etherscan_url": "https://etherscan.io/tx/0x1e0d144925e47ac7c0d680d72157fa718caa5a5b8baf40ff134a945acc4c7b15",
+      "verdict": "CONFIRMED_CIRCULAR_TRANSFER",
+      "is_wash_trade": true,
+      "audit_notes": "14.39-hour cycle between 0x77e9 and 0x958c; circular transfer confirmed; intent not proven."
+    }
+  ]
+}

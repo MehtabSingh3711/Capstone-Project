@@ -1,0 +1,34 @@
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Streamlit logs
+.streamlit/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Secrets & Environment variables (Fix S7)
+.env
+.env.*
+*.key
+*.pem
+
+# Insecure model formats (Fix S1, S7)
+*.pkl
+*.pickle
+
+# Temporary & local scratch data
+data/**/raw*
+scratch/

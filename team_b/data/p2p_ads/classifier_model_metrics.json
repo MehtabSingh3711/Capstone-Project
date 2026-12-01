@@ -1,0 +1,96 @@
+{
+  "milestone": "Week 7 \u2014 P2P Red-Flag Text Classifier Performance",
+  "authors": "Crypto Risk Analytics Engine",
+  "project": "Cross-Chain Crypto Risk Analytics Dashboard",
+  "timestamp": "2026-10-15T13:31:30.178412+00:00",
+  "model_architecture": {
+    "feature_extractor": "TF-IDF Vectorizer (ngram_range=(1,2), sublinear_tf=True, negations_preserved=True)",
+    "classifier": "LogisticRegression(C=2.0, solver='liblinear')",
+    "vocabulary_size": 1004,
+    "total_benchmark_samples": 80
+  },
+  "cross_validation_metrics_5fold": {
+    "mean_precision": 0.9314,
+    "std_precision": 0.0859,
+    "mean_recall": 0.85,
+    "std_recall": 0.0935,
+    "mean_f1": 0.8825,
+    "std_f1": 0.0503
+  },
+  "held_out_test_metrics": {
+    "accuracy": 0.875,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1_score": 0.8889,
+    "roc_auc": 0.9219,
+    "confusion_matrix": {
+      "true_negative": 6,
+      "false_positive": 2,
+      "false_negative": 0,
+      "true_positive": 8
+    }
+  },
+  "top_predictive_red_flag_tokens": [
+    {
+      "token": "remarks",
+      "coefficient": 0.8277
+    },
+    {
+      "token": "cash",
+      "coefficient": 0.6736
+    },
+    {
+      "token": "write",
+      "coefficient": 0.6178
+    },
+    {
+      "token": "deposit",
+      "coefficient": 0.559
+    },
+    {
+      "token": "telegram",
+      "coefficient": 0.5379
+    },
+    {
+      "token": "usdt",
+      "coefficient": 0.4316
+    },
+    {
+      "token": "physical",
+      "coefficient": 0.4246
+    },
+    {
+      "token": "machine",
+      "coefficient": 0.4039
+    },
+    {
+      "token": "deal",
+      "coefficient": 0.4007
+    },
+    {
+      "token": "bulk",
+      "coefficient": 0.3796
+    },
+    {
+      "token": "contact",
+      "coefficient": 0.3752
+    },
+    {
+      "token": "blank",
+      "coefficient": 0.3699
+    },
+    {
+      "token": "private",
+      "coefficient": 0.3665
+    },
+    {
+      "token": "slip",
+      "coefficient": 0.3427
+    },
+    {
+      "token": "release",
+      "coefficient": 0.3143
+    }
+  ],
+  "conclusions": "Cross-validated evaluation shows 93.1% \u00b1 8.6% precision and 85.0% \u00b1 9.4% recall across 5 stratified folds. Negations ('no', 'without') are preserved to detect narration tampering ('no crypto', 'without KYC'). Weights are stored as pure JSON for secure in-memory inference without pickle deserialization risk."
+}
