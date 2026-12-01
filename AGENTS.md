@@ -12,7 +12,7 @@ One person builds all of Team A (Sakshi + Mehtab):
 5. Cross-chain linker (3 signals -> match confidence) + hand-built test cases
 6. Exports + docs for Team C
 
-Out of scope: dashboard/API/frontend/deploy (Team C). NFT detector and P2P matcher are DONE (Team B) and live in `Capstone_Project_Hardik_Part/` (see "Team B folder").
+Out of scope: dashboard/API/frontend/deploy (Team C). NFT detector and P2P matcher are DONE (Team B) and live in `team_b/` (see "Team B folder").
 **Backlog and source of truth: `.codex/TASKS.md`** (task IDs, order, files, acceptance criteria).
 
 ## Stack & commands (valid after task A1)
@@ -25,18 +25,18 @@ Windows: use `python -m ...`, forward slashes, no bash-only syntax.
 No local GPU: all code must run on CPU. Training scripts take CLI args and stay notebook-free so they can run on Colab/Kaggle.
 
 ## Layout (main folder)
-Capstone_Project_Hardik_Part/   <- Team B's finished work. READ-ONLY. See next section.
+team_b/   <- Team B's finished work. READ-ONLY. See next section.
 data/{raw,processed,known_bad,exports}  (root-level data/ only; gitignored except exports/*.csv samples)
 src/{config.py, schema.py, ingest/, signals/, model/, crosschain/, export/}
 tests/ (mirrors src/)   scripts/   sql/   docs/   .codex/
-Root `pytest.ini` sets `testpaths = tests`; ruff excludes `Capstone_Project_Hardik_Part`. Team A tooling never touches Team B's tests or code.
+Root `pytest.ini` sets `testpaths = tests`; ruff excludes `team_b`. Team A tooling never touches Team B's tests or code.
 
-## Team B folder: `Capstone_Project_Hardik_Part/` (READ-ONLY)
+## Team B folder: `team_b/` (READ-ONLY)
 Finished, 36 tests passing. Do NOT read, edit, lint, or run anything in it, except task A25. Its pipeline (`run_full_pipeline.py`) overwrites its own data files, so never run it. Files use CRLF line endings; leave them.
 Everything you need is below. If a task needs more, read only the one file the task names.
 - Contents: NFT wash-trade detector, P2P ad collector + red-flag classifier, cash-out matcher, Streamlit demo, dashboard feed API (`scripts/dashboard_api.py`), API contract `data/api_contract_spec.json`.
 - Its flagged-wallet scores are Ethereum-only, 0-100 scale, addresses lowercase `0x...`. Its cash-out matcher currently runs on its own NFT wash-flagged wallets because Team A's flagged wallets did not exist yet. Plan: Team A's flagged wallets get plugged into it in task A26.
-- Its cross-check script reads `Capstone_Project_Hardik_Part/data/cross_chain_clusters.json` (list, or object with `clusters` or `pairs`). Each record: `cluster_id`, `eth_wallet`, `tron_wallet`, `confidence_score` (0-100), `bridge_protocol`, `bridge_volume_usdt`, `bridge_timestamp`. Only `eth_wallet` and `confidence_score` are required; missing optional fields are fine. Current status there: AWAITING_UPSTREAM_CROSS_CHAIN_FEED. Team A's cross-chain export must produce this file.
+- Its cross-check script reads `team_b/data/cross_chain_clusters.json` (list, or object with `clusters` or `pairs`). Each record: `cluster_id`, `eth_wallet`, `tron_wallet`, `confidence_score` (0-100), `bridge_protocol`, `bridge_volume_usdt`, `bridge_timestamp`. Only `eth_wallet` and `confidence_score` are required; missing optional fields are fine. Current status there: AWAITING_UPSTREAM_CROSS_CHAIN_FEED. Team A's cross-chain export must produce this file.
 - Its NFT table columns (for A4 schema alignment only): tx_hash, block_number, collection_id, contract_address, token_id, from_address, to_address, timestamp_iso, value_eth, marketplace, is_mint.
 - Its protocol exclusion list is `config/protocols.json` (address -> name). Reuse it as exchange/protocol labels in A15-A18 by copying the file into `data/known_bad/`, not by importing from Team B code.
 - Its `.env` uses `P2P_SALT_KEY` only. Do not reuse that name or file; Team A uses the root `.env`.

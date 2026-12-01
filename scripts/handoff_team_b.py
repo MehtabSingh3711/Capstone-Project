@@ -41,7 +41,7 @@ def main() -> int:
     )
     parser.add_argument(
         "--destination", type=Path,
-        default=repo_root / "Capstone_Project_Hardik_Part/data/cross_chain_clusters.json",
+        default=repo_root / "team_b/data/cross_chain_clusters.json",
     )
     parser.add_argument(
         "--backup-dir", type=Path,

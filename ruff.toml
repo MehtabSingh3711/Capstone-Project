@@ -1,3 +1,3 @@
 line-length = 88
 target-version = "py311"
-extend-exclude = ["Capstone_Project_Hardik_Part", ".venv"]
+extend-exclude = ["team_b", ".venv"]

@@ -1,17 +1,44 @@
-# Python
+# secrets
+.env
+!.env.example
+*.pem
+*.key
+
+# python / tools
+.venv/
 __pycache__/
-*.py[cod]
+*.pyc
 .pytest_cache/
 .ruff_cache/
-.venv/
-venv/
+.ipynb_checkpoints/
 
-# Local secrets
-/.env
+# experiment tracking and logs
 /mlruns/
+/logs/
+*.log
 
-# Runtime data; retain explicitly shared CSV samples.
+# data: ignore everything except small, needed files
 /data/*
-!/data/exports/
-/data/exports/*
-!/data/exports/*.csv
+!/data/known_bad/
+!/data/processed/
+/data/processed/*
+!/data/processed/xblock-rgcn-final/
+/data/processed/xblock-rgcn-final/*
+!/data/processed/xblock-rgcn-final/xblock_phishing_results/
+/data/processed/xblock-rgcn-final/xblock_phishing_results/*
+!/data/processed/xblock-rgcn-final/xblock_phishing_results/xblock_rgcn_checkpoint.pt
+
+# local-only files
+/ResearchPaper.pdf
+/.codex/config.toml
+docs/*STUDY*.md
+docs/*TUTORIAL*.md
+docs/*GUIDE*.md
+docs/VIVA_STUDY_GUIDE.md
+docs/debug.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
