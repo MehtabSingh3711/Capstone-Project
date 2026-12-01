@@ -71,5 +71,5 @@ Why: the Ethereum RGCN scored precision 75.1% on a balanced test but 7.3% on a 1
 - [x] A31 EASY: expand data/known_bad/bridge_links.csv with publicly linked Ethereum/TRON bridge transfers verified on-chain through src/config.py. Keep schema and existing row, dedupe by tx_hash. Rerun A21 in temporary exports, run pytest and Ruff, and report the verified rows and match counts. Do not commit data/.
 - [x] A32 EASY: synthetic demo of the unchanged cross-chain linker. Create labeled inputs and outputs in data/demo, scripts/run_crosschain_demo.py, docs/CROSSCHAIN_DEMO.md, and tests guarding real exports. Run pytest and Ruff, commit code/docs only.
 - [x] A34 EASY: rename Team B to team_b, update references and ignore rules, run safety checks and root tests, then commit locally. Preserve all Team B file contents.
-- [ ] A35 EASY (after A34, before A33): read-only Team B audit, with docs/TEAMB_AUDIT.md covering inventory, evidence, history, and three proposed workstreams.
+- [x] A35 EASY (after A34, before A33): read-only Team B audit, with docs/TEAMB_AUDIT.md covering inventory, evidence, history, and three proposed workstreams.
 - [ ] A33 EASY (after A35): write docs/TEAM_SPLIT.md and docs/PRESENTATION_OUTLINE.md; use TEAMB_AUDIT.md for Team B and leave names as placeholders until confirmed.
