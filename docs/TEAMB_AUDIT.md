@@ -62,10 +62,10 @@ The test file has 36 test functions across the combined system; tests are not di
 | Placeholder workstream | Included source files | Source lines | Related tests in shared suite |
 |---|---|---:|---:|
 | **Workstream B1, B2, B3 (assign names after the team confirms): B1 — NFT detector** | `collect_raw_nft_data.py`, `nft_starter_pull.py`, `clean_nft_data.py`, `extract_nft_signals.py`, `nft_wash_detector.py`, `validate_wash_detector.py`, `cross_reference_checker.py` | 2,188 | about 17 |
-| **Workstream B1, B2, B3 (assign names after the team confirms): B2 — P2P collection and risk scoring** | `p2p_ad_collector.py`, `p2p_red_flag_classifier.py`, `train_p2p_classifier.py`, `unified_redflag_scorer.py`, `auto_data_sync.py` | 1,518 | about 5 |
-| **Workstream B1, B2, B3 (assign names after the team confirms): B3 — cash-out, contracts and integration** | `cashout_timing_matcher.py`, `cashout_size_matcher.py`, `cashout_production_packager.py`, `cross_chain_nft_crosscheck.py`, `dashboard_api.py`, `data_contract_validator.py`, `benchmark_stress_test.py`, `http_client.py`, `run_full_pipeline.py`, `demo/dashboard_app.py` | 3,345 | about 14 |
+| **Workstream B1, B2, B3 (assign names after the team confirms): B2 — P2P collection, risk scoring and demo** | `p2p_ad_collector.py`, `p2p_red_flag_classifier.py`, `train_p2p_classifier.py`, `unified_redflag_scorer.py`, `auto_data_sync.py`, `demo/dashboard_app.py` | 2,381 | about 5 |
+| **Workstream B1, B2, B3 (assign names after the team confirms): B3 — cash-out, contracts and integration** | `cashout_timing_matcher.py`, `cashout_size_matcher.py`, `cashout_production_packager.py`, `cross_chain_nft_crosscheck.py`, `dashboard_api.py`, `data_contract_validator.py`, `benchmark_stress_test.py`, `http_client.py`, `run_full_pipeline.py` | 2,482 | about 14 |
 
-The remaining test functions cover shared artifact, summary and pipeline checks. Assignment of names to B1/B2/B3 must be confirmed by the team; Git does not settle it.
+The 36 test functions are mapped across those groups by their test names; the counts are estimates because all tests live in one shared suite. There is no distinct test function for the Streamlit demo itself, so B2's five tests cover its P2P scoring components, not the demo UI. Assignment of names to B1/B2/B3 must be confirmed by the team; Git does not settle it.
 
 ## 5. Presentation notes for each placeholder
 
@@ -85,8 +85,8 @@ The remaining test functions cover shared artifact, summary and pipeline checks.
 
 ### Workstream B2 — P2P collector and red-flag classifier
 
-- Slide topics: public ad collection; text cleanup and rule signals; labeled remarks and classifier; combining model and rule scores; privacy and sample limits.
-- Key files: `scripts/p2p_ad_collector.py`, `scripts/train_p2p_classifier.py`, `scripts/p2p_red_flag_classifier.py`, `scripts/unified_redflag_scorer.py`, `data/p2p_ads/classifier_model_metrics.json`.
+- Slide topics: public ad collection; text cleanup and rule signals; labeled remarks and classifier; combining model and rule scores; the six-tab demo; privacy and sample limits.
+- Key files: `scripts/p2p_ad_collector.py`, `scripts/train_p2p_classifier.py`, `scripts/p2p_red_flag_classifier.py`, `scripts/unified_redflag_scorer.py`, `demo/dashboard_app.py`, `data/p2p_ads/classifier_model_metrics.json`.
 - Reproduce command documented in README (not run): `python scripts/run_full_pipeline.py`.
 - Saved numbers: 80 benchmark samples, vocabulary size 1,004, five-fold mean F1 0.8825; held-out precision 0.80 and recall 1.00. Source: `data/p2p_ads/classifier_model_metrics.json`.
 - Viva questions and short answers:
@@ -99,8 +99,8 @@ The remaining test functions cover shared artifact, summary and pipeline checks.
 
 ### Workstream B3 — cash-out matcher, API and demo integration
 
-- Slide topics: matching on-chain movement to ad time/size; production thresholds and audit; Team A cross-chain feed check; Team C endpoint contract; Streamlit demo and limitations.
-- Key files: `scripts/cashout_timing_matcher.py`, `scripts/cashout_size_matcher.py`, `scripts/cashout_production_packager.py`, `scripts/dashboard_api.py`, `scripts/data_contract_validator.py`, `demo/dashboard_app.py`, `data/p2p_ads/week9_plausibility_audit.json`, `data/api_contract_spec.json`.
+- Slide topics: matching on-chain movement to ad time/size; production thresholds and audit; Team A cross-chain feed check; Team C endpoint contract; integration limitations.
+- Key files: `scripts/cashout_timing_matcher.py`, `scripts/cashout_size_matcher.py`, `scripts/cashout_production_packager.py`, `scripts/dashboard_api.py`, `scripts/data_contract_validator.py`, `data/p2p_ads/week9_plausibility_audit.json`, `data/api_contract_spec.json`.
 - Reproduce command documented in README (not run): `python scripts/run_full_pipeline.py`.
 - Saved numbers: 5,376 candidate pairs evaluated and 0 qualified matches in the stress benchmark; 20 candidate matches in the plausibility audit, 0 plausible; 50 control wallets, 0% baseline coincidence. Sources: `data/week12_benchmark_report.json` and `data/p2p_ads/week9_plausibility_audit.json`.
 - Viva questions and short answers:
@@ -108,7 +108,7 @@ The remaining test functions cover shared artifact, summary and pipeline checks.
   2. Why were there zero production matches? The saved snapshot had a strict time window and data-date mismatch described in the README. Zero is a valid result, not evidence that the matcher found successful cash-outs.
   3. What does the API provide? Python feed methods for NFT collection/pattern information, cash-out timelines/highlights, and cross-chain overlaps. The contract file names two backend paths for NFT flags and cash-out matches.
   4. What is the cross-chain cross-check? It compares Team A's supplied clusters with Team B's NFT flags. It is a compatibility/overlap check, not a wallet identity model.
-  5. What does the dashboard demonstrate? Six tabs display saved NFT, ad, cash-out, scorer, size-check and methodology artifacts. A demo view is not a deployed production service.
+  5. How does the integration serve the dashboard? The Python service methods prepare NFT and cash-out feed data against the documented contract. The code does not itself provide a deployed production HTTP service.
 - Honest limitation: the saved candidate audit did not establish plausible matches; timing/size coincidence is weak evidence and the feed can be empty when upstream verified links are absent.
 
 ## 6. Cross-check note for A33

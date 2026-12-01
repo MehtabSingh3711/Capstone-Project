@@ -77,4 +77,4 @@ Format: `- [ ] <task> | <source> | <files> | <what + why>`   ([x] = checker PASS
 - [x] A25 | coder-fast | scripts/handoff_team_b.py, tests/test_handoff_team_b.py, docs/TEAMB_CROSSCHECK.md | back up and hand off feed; accept an empty list with a notice and run the designated cross-check
 - [x] A34 | coder-fast | repository configuration and references | rename Team B and verify repository hygiene
 - [x] A35 | coder-fast | docs/TEAMB_AUDIT.md | read-only Team B inventory, history and proposed presentation workstreams
-- [ ] A33 | coder-fast | docs/TEAM_SPLIT.md, docs/PRESENTATION_OUTLINE.md | organize the six presentation workstreams using the Team B audit
+- [x] A33 | coder-fast | docs/TEAM_SPLIT.md, docs/PRESENTATION_OUTLINE.md | organize the six presentation workstreams using the Team B audit
