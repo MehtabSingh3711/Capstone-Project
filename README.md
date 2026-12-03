@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cross-Chain Crypto Risk Dashboard — Team A
+# Cross-Chain Crypto Risk Dashboard
 
 Evidence-based wallet risk scoring and cross-chain link analysis for Ethereum and TRON.
 
