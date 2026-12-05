@@ -1,6 +1,6 @@
 # Presentation workstreams
 
-**Repository uploaded by Mehtab; each member developed and presents their own part.** Names and assignments are to be confirmed before presenting. The six workstreams below describe presentation responsibility, not proof of individual authorship. Team B history was unavailable before the bulk folder import, so B1–B3 remain placeholders until the team assigns Hardik, Saurav and Vansh Chaudhary.
+**Repository uploaded by Mehtab; each member developed and presents their own part.** The six workstreams below describe presentation responsibility, not proof of individual authorship. Team B history was unavailable before the bulk folder import, so its workstream assignments reflect the current team split rather than verified individual authorship.
 
 ## Team A — shared evidence
 
@@ -76,11 +76,11 @@
      It shows how the linker behaves on clearly constructed examples.  
      It is not evidence of real-world accuracy.
 
-## Team B — placeholders; confirm names before presenting
+## Team B — assigned workstreams
 
 Team facts supplied by the project group: Team B comprises Hardik, Saurav and Vansh Chaudhary; all three contributed to the combined folder, which Hardik combined. The audit found no pre-import Git authorship history. It cannot assign an individual's workstream. The following balance uses the final audit grouping: B1 2,188 source lines / about 17 related tests; B2 2,381 lines / about 5; B3 2,482 lines / about 14. Counts are approximate mappings from the shared test file, not separate test suites (`docs/TEAMB_AUDIT.md`).
 
-### Workstream B1 — Vansh Choudhary: NFT wash-trade detector (assign name after team confirms)
+### Workstream B1 — Vansh Choudhary: NFT wash-trade detector
 
 - Slide topics: collect and clean transfers; derive loop signals; detect wash patterns; validate candidate flags; communicate false-positive limits.
 - Key files: `team_b/scripts/collect_raw_nft_data.py`, `team_b/scripts/clean_nft_data.py`, `team_b/scripts/extract_nft_signals.py`, `team_b/scripts/nft_wash_detector.py`, `team_b/scripts/validate_wash_detector.py` (paths and facts via `docs/TEAMB_AUDIT.md`; do not open the folder for A33).
@@ -104,7 +104,7 @@ Team facts supplied by the project group: Team B comprises Hardik, Saurav and Va
      The saved snapshot verified 6 of 9 flags.  
      That is a small sample and should not be generalized to all NFT activity.
 
-### Workstream B2 — Hardik: P2P ads, red-flag scoring and demo (assign name after team confirms)
+### Workstream B2 — Hardik: P2P ads, red-flag scoring and demo
 
 - Slide topics: public ad collection; rule-based language clues; text classifier; combined ad score; six-tab Streamlit demonstration.
 - Key files: `team_b/scripts/p2p_ad_collector.py`, `team_b/scripts/p2p_red_flag_classifier.py`, `team_b/scripts/train_p2p_classifier.py`, `team_b/scripts/unified_redflag_scorer.py`, `team_b/demo/dashboard_app.py` (from `docs/TEAMB_AUDIT.md`; do not open the folder for A33).
@@ -128,7 +128,7 @@ Team facts supplied by the project group: Team B comprises Hardik, Saurav and Va
      It displays saved NFT, P2P, cash-out and methodology views across six tabs.  
      A demo is not a deployed production service.
 
-### Workstream B3 — Saurav Singh: cash-out matcher, contracts and integration (assign name after team confirms)
+### Workstream B3 — Saurav Singh: cash-out matcher, contracts and integration
 
 - Slide topics: compare ad and on-chain timing/size; apply strict match checks; consume Team A's cross-chain feed; explain API contract; show audit and integration result.
 - Key files: `team_b/scripts/cashout_timing_matcher.py`, `team_b/scripts/cashout_size_matcher.py`, `team_b/scripts/cashout_production_packager.py`, `team_b/scripts/dashboard_api.py`, `team_b/scripts/data_contract_validator.py`, `team_b/data/api_contract_spec.json` (from `docs/TEAMB_AUDIT.md`; do not open the folder for A33).
